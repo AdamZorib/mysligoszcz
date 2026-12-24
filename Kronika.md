@@ -521,7 +521,7 @@ Płynie do niego Debrzynka. Mieszczanie z Debrzna mogli tu wędkować. [38](htt
 
 Od 1892 roku sąd dla mieszkańców. Stąd przychodzili gimnazjaliści. [43](https://www.digitale-sammlungen.de/de/view/bsb11501509?page=114) [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
 
-**Kroniki okolicy** [Słupia](https://adamzorib.github.io/slupia/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Słupia](https://adamzorib.github.io/slupia/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Myśligoszczy z mapy
 
