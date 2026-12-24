@@ -404,6 +404,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 419 | We wsi 231, na dworze 188. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 414 | We wsi 210, na dworze 204. [47](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 441 | 396 ewangelików, 45 katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html) |
+| 1933 | 509 | Spis powszechny. Cała gmina. [86](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 472 | Spis powszechny. Cała gmina. [86](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2021 | 210 | Spis powszechny. [1](https://pl.wikipedia.org/wiki/My%C5%9Bligoszcz) |
 
 ### Imiona i nazwiska
@@ -468,7 +470,7 @@ W 1910 roku urząd stanu cywilnego był w Mosinach, po niemiecku Mossin. Kato
 
 Akta dworu z lat 1569–1852 są w archiwum w Szczecinie. To trzynaście teczek. [58](https://polona.pl/preview/7e6757f8-f080-49a7-ae64-9a9562793bbe) Nie czytaliśmy ich jeszcze.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [86](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [87](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -518,7 +520,7 @@ Płynie do niego Debrzynka. Mieszczanie z Debrzna mogli tu wędkować. [38](htt
 
 Od 1892 roku sąd dla mieszkańców. Stąd przychodzili gimnazjaliści. [43](https://www.digitale-sammlungen.de/de/view/bsb11501509?page=114) [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
 
-**Kroniki okolicy** [Słupia](https://adamzorib.github.io/slupia/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Słupia](https://adamzorib.github.io/slupia/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Myśligoszczy z mapy
 
@@ -825,7 +827,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 85. [Dziennik Człuchowski, 10 X 2003, nr 41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74586) · PL  
    „Od stycznia Boboszewo jest odrębnym sołectwem”. — Tekst rozpoznany maszynowo · XII 2026
 
-86. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+86. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Marienfelde: 1925: 442, 1933: 509, 1939: 472. — Sprawdzono ze źródłem · XII 2026
+
+87. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
