@@ -170,7 +170,7 @@ W 1870 roku do kościoła w Marienfelde przyłączono na stałe ewangelików 
 
 ### Chora stajnia
 
-Nowym dziedzicem był Karl Hilgendorff. Miał prawie 900 hektarów i cegielnię. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W 1875 roku w jego stajni wybuchła nosacizna, zaraźliwa choroba, od której konie padają. [37](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=75) Po dwóch i pół roku wróciła, choć zwierzęta wyglądały zdrowo. Raport weterynarzy podał to jako przykład. [36](https://www.digitale-sammlungen.de/de/view/bsb11385651?page=54)
+Nowym dziedzicem był Karl Hilgendorff. Miał prawie 900 hektarów i cegielnię. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W 1875 roku w jego stajni wybuchła nosacizna, zaraźliwa choroba, od której konie padają. [37](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=75) Ustała w sierpniu 1876 roku. Po dwóch i pół roku wróciła, choć zwierzęta wyglądały zdrowo. Raport weterynarzy podał to jako przykład. [36](https://www.digitale-sammlungen.de/de/view/bsb11385651?page=54)
 
 ### Jeden nauczyciel
 
@@ -242,7 +242,7 @@ Dziś we wsi jest kaplica Matki Boskiej Częstochowskiej. [79](https://bibliotek
 
 ### Pierwsi w powiecie
 
-W 1966 roku gazeta pisała o remontach we wsiach koło Człuchowa. Od Myśligoszczy się zaczęło, „teraz ruch obejmuje cały powiat”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) W latach osiemdziesiątych młodzież z ZSMP budowała kluby i boiska, także w Myśligoszczy. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Wieś zgłosiła też budowę świetlicy. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3401)
+W 1966 roku gazeta pisała o remontach we wsiach koło Człuchowa. Od Myśligoszczy się zaczęło, „teraz ruch obejmuje cały powiat”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) W latach osiemdziesiątych młodzież ze Związku Socjalistycznej Młodzieży Polskiej budowała kluby i boiska, także w Myśligoszczy. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Wieś zgłosiła też budowę świetlicy. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3401)
 
 ### Granatowym maluchem
 
@@ -254,7 +254,7 @@ W latach siedemdziesiątych stało tu jeszcze dużo grobowców. „Później by
 
 „Sołtys Myśligoszczy chodzi w spódnicy”, napisała gazeta w grudniu 2001 roku. Halina Bełcik była wdową. Sama prowadziła gospodarstwo: trzynaście i pół hektara, dwa ciągniki, chlewnia. Na sołtysa wybrały ją dwie trzecie głosujących. „Najgorsza jest dla mnie jesienna orka”, przyznała. „Już samo ustawienie pługa jest trudne”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67623)
 
-W tamtych latach dzieci ze szkolnego klubu 4-H urządziły ze szkołą wyspę do odpoczynku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) Stanął na niej wigwam. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67623) W 2002 roku pewna firma chciała pakować śmieci w dawnej jednostce wojskowej. Mieszkańcy zaprotestowali i firma zrezygnowała. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
+W tamtych latach dzieci ze szkolnego klubu 4-H, w którym robiły własne projekty, urządziły ze szkołą wyspę do odpoczynku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) Stanął na niej wigwam. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67623) W 2002 roku pewna firma chciała pakować śmieci w dawnej jednostce wojskowej. Mieszkańcy zaprotestowali i firma zrezygnowała. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
 
 ### Szkoła zostaje
 
@@ -304,7 +304,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1414** — Pożar drewnianego kościoła, według niemieckich autorów. [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/112/)
 
-**1570** — Jan Podewils płaci podatek z 30 łanów. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n259/mode/1up)
+**1570** — Jan Podewils płaci podatek z 30 łanów. Wieś ma ich 34. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n259/mode/1up)
 
 **6 XII 1577** — Daniel Kniphof zostaje pastorem w Marienfelde. [14](https://archive.org/details/archiv-fur-reformationsgeschichte-10)
 
