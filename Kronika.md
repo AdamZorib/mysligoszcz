@@ -406,6 +406,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1925 | 441 | 396 ewangelików, 45 katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html) |
 | 1933 | 509 | Spis powszechny. Cała gmina. [86](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 472 | Spis powszechny. Cała gmina. [86](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 221 | Spis powszechny. [87](https://www.polskawliczbach.pl/wies_Mysligoszcz) |
 | 2021 | 210 | Spis powszechny. [1](https://pl.wikipedia.org/wiki/My%C5%9Bligoszcz) |
 
 ### Imiona i nazwiska
@@ -470,7 +471,7 @@ W 1910 roku urząd stanu cywilnego był w Mosinach, po niemiecku Mossin. Kato
 
 Akta dworu z lat 1569–1852 są w archiwum w Szczecinie. To trzynaście teczek. [58](https://polona.pl/preview/7e6757f8-f080-49a7-ae64-9a9562793bbe) Nie czytaliśmy ich jeszcze.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [87](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [88](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -830,7 +831,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 86. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Marienfelde: 1925: 442, 1933: 509, 1939: 472. — Sprawdzono ze źródłem · XII 2026
 
-87. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+87. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Mysligoszcz) · PL  
+   Mieszkańcy w spisach powszechnych: 221 w 2002 roku i 210 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+88. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
