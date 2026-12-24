@@ -214,7 +214,7 @@ Marienfelde w spisie szkół, wiersz 255. [48](https://archive.org/details/dlib
 
 ### Ziemia za granicą
 
-W lutym 1935 roku M. Jahnz z Marienfelde ogłosił w niemieckiej gazecie w Poznaniu, że szuka ewangelickiego małżeństwa. Miało samodzielnie poprowadzić „majątek w Polsce, 600 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga)”. [57](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71079756/page/n7/mode/1up) Wygląda na to, że mieszkał w Niemczech, a ziemię miał po drugiej stronie granicy.
+W lutym 1935 roku M. Jahnz z Marienfelde ogłosił w niemieckiej gazecie w Poznaniu, że szuka ewangelickiego małżeństwa. Miało samodzielnie poprowadzić „majątek w Polsce, 600 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga)”. [57](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71079756/page/n7/mode/1up) Swój adres podał po niemieckiej stronie, a majątek leżał po polskiej. Gdzie dokładnie, nie napisał.
 
 ### Piekło i zmora
 
