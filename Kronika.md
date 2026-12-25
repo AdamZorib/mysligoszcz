@@ -174,9 +174,31 @@ W 1870 roku do kościoła w Marienfelde przyłączono na stałe ewangelików 
 
 Nowym dziedzicem był Karl Hilgendorff. Miał prawie 900 hektarów i cegielnię. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W 1875 roku w jego stajni wybuchła nosacizna, zaraźliwa choroba, od której konie padają. [37](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=75) Ustała w sierpniu 1876 roku. Po dwóch i pół roku wróciła, choć zwierzęta wyglądały zdrowo. Raport weterynarzy podał to jako przykład. [36](https://www.digitale-sammlungen.de/de/view/bsb11385651?page=54)
 
+### Drugi generał
+
+Jeden generał się tu urodził, drugi tu umarł. Helmuth von Weltzien pochodził z Meklemburgii. W 1818 roku był grenadierem i miał około dziewiętnastu lat. Już w styczniu następnego roku był podchorążym. Czterdzieści lat po wstąpieniu do wojska został generałem. Wcześniej był komendantem twierdzy w Głogowie. W 1863 roku odszedł na emeryturę. [91](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287)
+
+![Przebieg służby](assets/weltzien1879.webp)
+
+Wpis o generale w druku z 1895 roku. W ostatnim wierszu: zmarł „zu Marienfelde, Kr. Schlochau”, czyli w Myśligoszczy. [91](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287)
+
+Zmarł 22 lipca 1879 roku w Myśligoszczy. [91](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287) Tego samego dnia lipca, 71 lat wcześniej, urodził się tu Adolf von Rosenberg-Gruszczynski. [24](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=381) Skąd Weltzien wziął się we wsi, nie wiemy.
+
+### Dwa sąsiednie domy
+
+Latem 1886 roku urząd liczył chorych na tyfus plamisty w całej rejencji kwidzyńskiej, od Torunia po Człuchów. Wymienił tylko jedno ognisko choroby: folwark Düsterbruch koło Marienfelde. Zachorowało tam sześć osób z dwóch sąsiednich domów. Pod koniec września troje było już zdrowych, a troje jeszcze się leczyło. [90](https://www.digitale-sammlungen.de/de/view/bsb11465136?page=318) Czy wyzdrowieli, nie wiemy.
+
+W powiatach toruńskim i chełmińskim było w tym czasie po jednym chorym. [90](https://www.digitale-sammlungen.de/de/view/bsb11465136?page=318)
+
 ### Jeden nauczyciel
 
 W 1887 roku Robert Wiese miał 24 lata i 106 uczniów. Uczył ich sam, wszystkich w jednej klasie. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+Posada w Myśligoszczy bywała wolna. Od października 1866 roku szkoła nie miała nauczyciela. Chętni mieli wysłać świadectwa do dworu. [92](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=360) W 1895 roku na własną prośbę odszedł nauczyciel Steltner. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_050_257280/page/n5) Rok później szukano następnego, a od stycznia 1900 roku znowu. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337894/page/n2) [95](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=301) Pisało się już nie do dworu, tylko do inspektora szkolnego, w 1896 roku w Człuchowie, a trzy lata później w Debrznie. Ogłoszenia mówiły teraz o „pierwszej” posadzie, więc nauczycieli było pewnie już dwóch. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337894/page/n2) [95](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=301)
+
+![Wolna posada](assets/szkola1866.webp)
+
+Ogłoszenie urzędu: szkoła w Marienfelde szuka nauczyciela ewangelika. [92](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=360)
 
 ### Sześć zamiast dwunastu
 
@@ -185,6 +207,10 @@ Sąd był w Człuchowie, dwanaście kilometrów od wsi. Do Debrzna, gdzie też 
 ![Dwanaście kilometrów albo sześć](assets/sad1892.webp)
 
 Uzasadnienie zmiany sądu w druku pruskiej Izby Panów. [42](https://www.digitale-sammlungen.de/de/view/bsb11502327?page=63)
+
+### Dla powodzian
+
+We wrześniu 1897 roku gazeta z Grudziądza zbierała pieniądze dla powodzian. Drukowała, kto ile dał. Szkoła w Myśligoszczy przysłała 8 marek i 72 fenigi. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_206_264720/page/n2)
 
 ### Bez lekcji
 
@@ -244,7 +270,7 @@ Dziś we wsi jest kaplica Matki Boskiej Częstochowskiej. [79](https://bibliotek
 
 ### Pierwsi w powiecie
 
-W 1966 roku gazeta pisała o remontach we wsiach koło Człuchowa. Od Myśligoszczy się zaczęło, „teraz ruch obejmuje cały powiat”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) W latach osiemdziesiątych młodzież ze Związku Socjalistycznej Młodzieży Polskiej budowała kluby i boiska, także w Myśligoszczy. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Wieś zgłosiła też budowę świetlicy. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3401)
+W 1966 roku gazeta pisała o remontach we wsiach koło Człuchowa. Od Myśligoszczy się zaczęło, „teraz ruch obejmuje cały powiat”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) 3 listopada 1970 roku przyszła wichura i zwaliła we wsi stodołę i oborę. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70678) W latach osiemdziesiątych młodzież ze Związku Socjalistycznej Młodzieży Polskiej budowała kluby i boiska, także w Myśligoszczy. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Wieś zgłosiła też budowę świetlicy. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3401)
 
 ### Granatowym maluchem
 
@@ -338,11 +364,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1870** — Ewangelicy ze Słupi i Mosin należą odtąd do kościoła w Marienfelde. [34](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
+**22 VII 1879** — W Myśligoszczy umiera generał Helmuth von Weltzien. [91](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287)
+
 **ok. 1882** — Gimnazjaliści pomagają przy wykopaliskach. [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
 
 **1887** — Jeden nauczyciel uczy 106 dzieci. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
+**lato 1886** — Tyfus plamisty w folwarku Düsterbruch. [90](https://www.digitale-sammlungen.de/de/view/bsb11465136?page=318)
+
 **1 X 1892** — Do sądu jest już tylko sześć kilometrów. [43](https://www.digitale-sammlungen.de/de/view/bsb11501509?page=114)
+
+**IX 1897** — Szkoła daje pieniądze dla powodzian. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_206_264720/page/n2)
 
 **10 IX 1906** — Gimnazjaliści oglądają manewry. [46](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
 
@@ -363,6 +395,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 III 1966** — Grodzisko trafia do rejestru zabytków. [61](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
 **VI 1966** — Gazeta: odbudowa wsi zaczęła się w Myśligoszczy. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245)
+
+**3 XI 1970** — Wichura zwala stodołę i oborę. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70678)
 
 **IX 2001** — Szkolny klub 4-H najlepszy w Polsce. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
 
@@ -449,7 +483,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Karl Hilgendorff** — dziedzic
 
+**Helmuth von Weltzien** — generał, zmarł we wsi w 1879 roku
+
 **Robert Wiese** — nauczyciel w 1887 roku
+
+**Steltner** — nauczyciel, odszedł w 1895 roku
 
 **Waschau** — właściciele dworu w 1915 roku
 
@@ -841,6 +879,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n3) · DE  
    S. 4: kronika szkoły, wykopaliska w Marienfelde jesienią 1882 roku. — Odczyt ze skanu · XII 2026
+
+90. [Veröffentlichungen des Kaiserlichen Gesundheitsamtes 10, 1886](https://www.digitale-sammlungen.de/de/view/bsb11465136?page=318) · DE  
+   S. 676. Tyfus plamisty w rejencji kwidzyńskiej, III kwartał 1886: jedyna mała epidemia w Düsterbruch, sześć osób w dwóch sąsiednich domach. — Odczyt ze skanu · XII 2026
+
+91. [Die Generale der Chur-Brandenburgischen und Königlich Preußischen Armee, 1895, s. 261, nr 618](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287) · DE  
+   Przebieg służby generała Helmutha von Weltziena. Zmarł 22 lipca 1879 roku w Marienfelde, powiat Człuchów. — Odczyt ze skanu · XII 2026
+
+92. [Dziennik Urzędowy rejencji kwidzyńskiej, 1866](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=360) · DE  
+   Ogłoszenie: posada nauczyciela w Marienfelde wolna od 1 października. Zgłoszenia do dworu. — Odczyt ze skanu · XII 2026
+
+93. [Der Gesellige nr 50, 28 II 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_050_257280/page/n5) · DE  
+   Nauczyciel Steltner z Marienfelde przeniesiony na własną prośbę. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [Thorner Zeitung nr 151, 30 VI 1896](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337894/page/n2) · DE  
+   Lista wolnych posad: pierwsza posada w Marienfelde, powiat Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+95. [Dziennik Urzędowy rejencji kwidzyńskiej, 1899, s. 291](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=301) · DE  
+   Pierwsza posada nauczyciela w Marienfelde wolna od 1 stycznia 1900 roku. — Odczyt ze skanu · XII 2026
+
+96. [Der Gesellige nr 206, 3 IX 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_206_264720/page/n2) · DE  
+   Lista darów dla powodzian: szkoła Marienfelde, 8,72 marki. — Tekst rozpoznany maszynowo · XII 2026
+
+97. [Głos nr 310, 6 XI 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70678) · PL  
+   Wichura w powiecie człuchowskim: zwalona stodoła i obora w Myśligoszczy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
