@@ -374,9 +374,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **ok. 1882** — Gimnazjaliści pomagają przy wykopaliskach. [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
 
-**1887** — Jeden nauczyciel uczy 106 dzieci. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
-
 **lato 1886** — Tyfus plamisty w folwarku Düsterbruch. [90](https://www.digitale-sammlungen.de/de/view/bsb11465136?page=318)
+
+**1887** — Jeden nauczyciel uczy 106 dzieci. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
 **1 X 1892** — Do sądu jest już tylko sześć kilometrów. [43](https://www.digitale-sammlungen.de/de/view/bsb11501509?page=114)
 
