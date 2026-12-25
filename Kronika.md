@@ -8,7 +8,7 @@ Przez Myśligoszcz biegnie szosa z [Człuchowa](https://adamzorib.github.io/czlu
 
 ### Gimnazjaliści i stary grób
 
-Zanim powstała wieś, ludzie budowali tu zmarłym groby z kamiennych płyt. W 1882 roku odsłonił je Hugo Conwentz, badacz z Gdańska. Przy kopaniu pomagali mu doktor Petersdorff, rektor szkoły w Debrznie, i „wielka liczba” jego gimnazjalistów. [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
+Zanim powstała wieś, ludzie budowali tu zmarłym groby z kamiennych płyt. Około 1882 roku odsłonił je Hugo Conwentz, badacz z Gdańska. Przy kopaniu pomagali mu doktor Petersdorff, rektor szkoły w Debrznie, i „wielka liczba” jego gimnazjalistów. [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
 
 ### Szaniec bez Szwedów
 
@@ -258,7 +258,7 @@ W tamtych latach dzieci ze szkolnego klubu 4-H, w którym robiły własne proj
 
 ### Szkoła zostaje
 
-Szkoła w Myśligoszczy była najmniejszą wiejską szkołą w gminie. W 2003 roku chodziło do niej 84 dzieci. Osiem na dziesięć dojeżdżało. Miała podjazdy i uczyła też dzieci z niepełnosprawnościami. W jej znaku jedno dziecko podawało rękę drugiemu, na wózku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542)
+Szkoła w Myśligoszczy była najmniejszą wiejską szkołą w gminie. W 2003 roku chodziło do niej 84 dzieci. Osiem na dziesięć dojeżdżało. Miała podjazdy i uczyła też dzieci z niepełnosprawnościami. W jej znaku jedno dziecko podawało rękę drugiemu, na wózku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) Szkoła wydawała gazetkę „Prymusik” i dawała wszystkim drugie śniadanie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542)
 
 Na początku marca 2005 roku gazeta podała, że radni chcą ją zlikwidować, „mimo zdecydowanego sprzeciwu mieszkańców”. Miała zostać tylko filia dla najmłodszych klas. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81772) Dwa tygodnie później gazeta doniosła, że kurator się nie zgodził. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774) W 2010 roku szkoła działała dalej, już po remoncie. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651)
 
@@ -268,7 +268,7 @@ Tego samego lata, w 2005 roku, wieś urządziła dożynki. Rzucano drewnianą 
 
 ### Pytają tylko o piec
 
-W 2007 roku kilka rodzin piekło jeszcze własny chleb. W jednym z domów piec miał około stu lat. Kiedy rodzina wprowadziła się tu po wojnie, już był stary. Ciasto rosło dziesięć godzin. Potem trzeba je było ugniatać co najmniej godzinę. Naraz wchodziło szesnaście dużych bochenków. „Jak się źle wyrobi, domownicy wyczują”, mówiła gospodyni. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
+W 2007 roku kilka rodzin piekło jeszcze własny chleb. W jednym z domów piec miał około stu lat. Kiedy rodzina wprowadziła się tu po wojnie, już był stary. Ciasto rosło dziesięć godzin. Potem trzeba je było ugniatać co najmniej godzinę. Naraz wchodziło szesnaście dużych bochenków. „Jak się źle wyrobi, domownicy wyczują”, mówiła gospodyni. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056) Jej matka piekła jeszcze na liściu kapusty. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
 
 Przed wojną mieszkali w tym domu szewc i krawiec. Czasem przyjeżdżają potomkowie dawnych mieszkańców. „Pytają jedynie o piec”. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
 
@@ -336,7 +336,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1870** — Ewangelicy ze Słupi i Mosin należą odtąd do kościoła w Marienfelde. [34](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
-**1882** — Gimnazjaliści pomagają przy wykopaliskach. [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
+**ok. 1882** — Gimnazjaliści pomagają przy wykopaliskach. [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
 
 **1887** — Jeden nauczyciel uczy 106 dzieci. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
