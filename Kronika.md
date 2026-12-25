@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Gród, sołtys i rzeczka
 
-Przez Myśligoszcz biegnie szosa z Człuchowa do Debrzna. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Do 1945 roku wieś nazywała się Marienfelde, czyli „pole Marii”. Imię Marii wzięła zapewne od patronki kościoła. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W jej historii ciągle ktoś jest w drodze.
+Przez Myśligoszcz biegnie szosa z [Człuchowa](https://adamzorib.github.io/czluchow/) do Debrzna. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Do 1945 roku wieś nazywała się Marienfelde, czyli „pole Marii”. Imię Marii wzięła zapewne od patronki kościoła. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W jej historii ciągle ktoś jest w drodze.
 
 ### Gimnazjaliści i stary grób
 
