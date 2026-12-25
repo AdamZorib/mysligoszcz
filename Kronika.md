@@ -10,6 +10,8 @@ Przez Myśligoszcz biegnie szosa z [Człuchowa](https://adamzorib.github.io/czlu
 
 Zanim powstała wieś, ludzie budowali tu zmarłym groby z kamiennych płyt. Około 1882 roku odsłonił je Hugo Conwentz, badacz z Gdańska. Przy kopaniu pomagali mu doktor Petersdorff, rektor szkoły w Debrznie, i „wielka liczba” jego gimnazjalistów. [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
 
+Kronika szkoły podaje, że były dwa takie wyjścia. Za pierwszym razem najstarsi uczniowie zobaczyli z Conwentzem grób skrzynkowy, ślad pradawnego ogniska i wał grodu. W ferie jesienne 1882 roku rektor wrócił z kilkoma chłopcami. Na cmentarzu w Myśligoszczy odsłonili drugi grób, dobrze zachowany, a w nim wiele zdobionych urn. [89](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n3)
+
 ### Szaniec bez Szwedów
 
 Na południe od wsi, nad strugą, jest owalny wał. [9](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f) Na mapie z 1874 roku ma podpis „Schwedenschanze”, szwedzki szaniec. [35](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) Jeszcze w 2008 roku przewodnik rowerowy pisał, że w XVII wieku obozowali tu Szwedzi. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503)
@@ -836,6 +838,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+89. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n3) · DE  
+   S. 4: kronika szkoły, wykopaliska w Marienfelde jesienią 1882 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
