@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Gród, sołtys i rzeczka
 
-Przez Myśligoszcz biegnie szosa z [Człuchowa](https://adamzorib.github.io/czluchow/) do Debrzna. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Do 1945 roku wieś nazywała się Marienfelde, czyli „pole Marii”. Imię Marii wzięła zapewne od patronki kościoła. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W jej historii ciągle ktoś jest w drodze.
+Przez Myśligoszcz biegnie szosa z [Człuchowa](https://adamzorib.github.io/czluchow/) do [Debrzna](https://adamzorib.github.io/debrzno/). [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Do 1945 roku wieś nazywała się Marienfelde, czyli „pole Marii”. Imię Marii wzięła zapewne od patronki kościoła. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W jej historii ciągle ktoś jest w drodze.
 
 ### Gimnazjaliści i stary grób
 
@@ -521,7 +521,7 @@ Płynie do niego Debrzynka. Mieszczanie z Debrzna mogli tu wędkować. [38](htt
 
 Od 1892 roku sąd dla mieszkańców. Stąd przychodzili gimnazjaliści. [43](https://www.digitale-sammlungen.de/de/view/bsb11501509?page=114) [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
 
-**Kroniki okolicy** [Słupia](https://adamzorib.github.io/slupia/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Słupia](https://adamzorib.github.io/slupia/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Myśligoszczy z mapy
 
