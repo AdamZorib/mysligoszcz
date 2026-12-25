@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Gród, sołtys i rzeczka
 
-Przez Myśligoszcz biegnie szosa z [Człuchowa](https://adamzorib.github.io/czluchow/) do [Debrzna](https://adamzorib.github.io/debrzno/). [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Do 1945 roku wieś nazywała się Marienfelde, czyli „pole Marii”. Imię Marii wzięła zapewne od patronki kościoła. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W jej historii ciągle ktoś jest w drodze.
+Przez Myśligoszcz biegnie szosa z [Człuchowa](https://adamzorib.github.io/czluchow/) do Debrzna. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Do 1945 roku wieś nazywała się Marienfelde, czyli „pole Marii”. Imię Marii wzięła zapewne od patronki kościoła. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W jej historii ciągle ktoś jest w drodze.
 
 ### Gimnazjaliści i stary grób
 
@@ -226,7 +226,7 @@ Wąwóz „Die Hölle” na zachód od wsi, szaniec na południe. Mapa 1∶25 00
 
 ### Luty 1945
 
-Wojska radzieckie zajęły wieś 24 lutego 1945 roku, tego samego dnia co Debrzno, Słupię i Mosiny. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Co przeżyli mieszkańcy, nie wiemy. Nie znaleźliśmy żadnego świadka, który by to opisał.
+Kalendarz walk z gazety podaje, że wojska radzieckie zajęły wieś 24 lutego 1945 roku, tego samego dnia co Debrzno, Słupię i Mosiny. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) W Debrznie [data nie jest jednak całkiem pewna](https://adamzorib.github.io/debrzno/#luty1945). Co przeżyli mieszkańcy, nie wiemy. Nie znaleźliśmy żadnego świadka, który by to opisał.
 
 ## Od 1945 · Obroniona szkoła i stary piec
 
