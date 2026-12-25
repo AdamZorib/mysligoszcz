@@ -212,6 +212,12 @@ Uzasadnienie zmiany sądu w druku pruskiej Izby Panów. [42](https://www.digita
 
 We wrześniu 1897 roku gazeta z Grudziądza zbierała pieniądze dla powodzian. Drukowała, kto ile dał. Szkoła w Myśligoszczy przysłała 8 marek i 72 fenigi. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_206_264720/page/n2)
 
+### Człowiek w lesie
+
+Pod koniec sierpnia 1905 roku dekarz Julius Witt z Debrzna wyszedł z domu. Podobno szedł do pracy poza miastem. W poniedziałek rano rozeszła się wiadomość, że w lesie koło Myśligoszczy ktoś wisi na drzewie. To był on. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1)
+
+Drzewko było słabe, a Witt klęczał. Zaczęto podejrzewać, że to nie samobójstwo, tylko morderstwo. Z Chojnic przyjechał prokurator, a z [Białego Boru](https://adamzorib.github.io/bialy-bor/) lekarz. Dwie osoby z rodziny aresztowano. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1) Czym skończyła się ta sprawa, nie wiemy.
+
 ### Bez lekcji
 
 10 września 1906 roku gimnazjaliści z Debrzna znowu przyszli do wsi. Tym razem oglądali z nauczycielami manewry wojska. Lekcje przed południem odwołano. [46](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
@@ -375,6 +381,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 X 1892** — Do sądu jest już tylko sześć kilometrów. [43](https://www.digitale-sammlungen.de/de/view/bsb11501509?page=114)
 
 **IX 1897** — Szkoła daje pieniądze dla powodzian. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_206_264720/page/n2)
+
+**VIII 1905** — W lesie znaleziono ciało dekarza Witta. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1)
 
 **10 IX 1906** — Gimnazjaliści oglądają manewry. [46](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
 
@@ -903,6 +911,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [Głos nr 310, 6 XI 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70678) · PL  
    Wichura w powiecie człuchowskim: zwalona stodoła i obora w Myśligoszczy. — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Thorner Zeitung nr 206, 2 IX 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1) · DE  
+   Wiadomość z Debrzna o dekarzu znalezionym w lesie koło Myśligoszczy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
