@@ -370,12 +370,6 @@ Na początku marca 2005 roku gazeta podała, że radni chcą ją zlikwidować, 
 
 Tego samego lata, w 2005 roku, wieś urządziła dożynki. Rzucano drewnianą dzidą do dzika. Dzieci rozdzielały owies, pszenicę i żyto. Ksiądz miał rozerwać snopek, ale przeszkadzała mu sutanna. Burmistrz zremisował w młóceniu cepem. „Trenowałem, gdy byłem jeszcze dzieckiem”, wyjaśnił. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81955)
 
-### Pytają tylko o piec
-
-W 2007 roku kilka rodzin piekło jeszcze własny chleb. W jednym z domów piec miał około stu lat. Kiedy rodzina wprowadziła się tu po wojnie, już był stary. Ciasto rosło dziesięć godzin. Potem trzeba je było ugniatać co najmniej godzinę. Naraz wchodziło szesnaście dużych bochenków. „Jak się źle wyrobi, domownicy wyczują”, mówiła gospodyni. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056) Jej matka piekła jeszcze na liściu kapusty. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
-
-Przed wojną mieszkali w tym domu szewc i krawiec. Czasem przyjeżdżają potomkowie dawnych mieszkańców. „Pytają jedynie o piec”. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
-
 ### Pierożki z jabłkami
 
 Szkolny klub 4-H działał od 2000 roku. Za pierwszy projekt dostał w Warszawie główną nagrodę i puchar ministra. Potem dzieci urządzały wyspę, włączały ją do szlaku rowerowego i badały, jak się piecze chleb. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627) [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
@@ -383,6 +377,12 @@ Szkolny klub 4-H działał od 2000 roku. Za pierwszy projekt dostał w Warszaw
 W 2006 roku wymyśliły ciasto z tego, co akurat dojrzewa. Pierożki z jabłkami dały im pierwsze miejsce, puchar marszałka i pięć dni w hotelu w Sopocie. Do tego namiot, lodówkę na wyjazdy i rower do ćwiczeń. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627)
 
 Rok wcześniej we wsi rozegrano pierwszy turniej tenisa stołowego. W finale studentka „rozłożyła sołtysa na łopatki”. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775)
+
+### Pytają tylko o piec
+
+W 2007 roku kilka rodzin piekło jeszcze własny chleb. W jednym z domów piec miał około stu lat. Kiedy rodzina wprowadziła się tu po wojnie, już był stary. Ciasto rosło dziesięć godzin. Potem trzeba je było ugniatać co najmniej godzinę. Naraz wchodziło szesnaście dużych bochenków. „Jak się źle wyrobi, domownicy wyczują”, mówiła gospodyni. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056) Jej matka piekła jeszcze na liściu kapusty. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
+
+Przed wojną mieszkali w tym domu szewc i krawiec. Czasem przyjeżdżają potomkowie dawnych mieszkańców. „Pytają jedynie o piec”. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
 
 ### Dziury i motocyklista
 
