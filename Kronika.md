@@ -162,6 +162,20 @@ List gończy za Moritzem Mappesem. [31](https://www.digitale-sammlungen.de/de/vi
 
 Cztery lata wcześniej szukano też dziewiętnastoletniego parobka stąd, Friedricha Brocoba. Chodziło o zwykłą kradzież. Urząd nie umiał podać, jak wygląda. Prosił jednak, żeby odstawić go w więzach. [30](https://www.digitale-sammlungen.de/de/view/bsb10795763?page=474)
 
+### Kolej, byle nie przez piaski
+
+W sierpniu 1862 roku berlińska gazeta wydrukowała prośbę do pruskiej izby panów. Podpisali ją trzej właściciele ziemi: von Schuckmann z Myśligoszczy, Witte z [Mosin](https://adamzorib.github.io/mosiny/) i Maertins z [Głędowa](https://adamzorib.github.io/gledowo/). Chcieli, żeby kolej z Tczewa do Berlina szła przez Chojnice. Wtedy opłaciłoby się wozić zboże do Berlina. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HR6WZ5BS62KIFY5GM6U6HMQOHGMU57GB?issuepage=6)
+
+Poseł Hummel wolał inną trasę. O niej napisali ostro. Przez co najmniej piętnaście mil miała iść prawie samym piaskiem, za to tuż koło majątku posła. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HR6WZ5BS62KIFY5GM6U6HMQOHGMU57GB?issuepage=6)
+
+### Generał kupuje majątek
+
+W czerwcu 1864 roku gazeta podała, że von Schuckmann, potomek pruskiego ministra, sprzedał Myśligoszcz. Kupił ją generał von Weltzien. Za 3600 mórg, czyli około 900 hektarów, dał 145 000 talarów. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEMCBWIXSZLSFJLOCQG36G7PQGPW5ZCK?issuepage=3) To najpewniej ten sam generał, który zmarł tu w 1879 roku. Majątek kupiłby więc rok po odejściu z wojska. [91](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287) W 1875 roku dziedzicem był już jednak Karl Hilgendorff. [37](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=75)
+
+![145 000 talarów](assets/u_weltzien1864.webp)
+
+Koniec wiadomości o sprzedaży majątków. Marienfelde to Myśligoszcz. 28 czerwca 1864 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEMCBWIXSZLSFJLOCQG36G7PQGPW5ZCK?issuepage=3)
+
 ### Kula na karku
 
 W 1866 roku na wojnie z Austrią był hornista Moritz Zühlke z Marienfelde. Kula otarła mu kark. Został przy swojej kompanii. [32](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=155)
@@ -194,7 +208,7 @@ Jeden generał się tu urodził, drugi tu umarł. Helmuth von Weltzien pochodzi�
 
 Wpis o generale w druku z 1895 roku. W ostatnim wierszu: zmarł „zu Marienfelde, Kr. Schlochau”, czyli w Myśligoszczy. [91](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287)
 
-Zmarł 22 lipca 1879 roku w Myśligoszczy. [91](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287) Tego samego dnia lipca, 71 lat wcześniej, urodził się tu Adolf von Rosenberg-Gruszczynski. [24](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=381) Skąd Weltzien wziął się we wsi, nie wiemy.
+Zmarł 22 lipca 1879 roku w Myśligoszczy. [91](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287) Tego samego dnia lipca, 71 lat wcześniej, urodził się tu Adolf von Rosenberg-Gruszczynski. [24](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=381) Najpewniej to on kupił tutejszy majątek w 1864 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEMCBWIXSZLSFJLOCQG36G7PQGPW5ZCK?issuepage=3)
 
 ### Dwa sąsiednie domy
 
@@ -238,6 +252,16 @@ Drzewko było słabe, a Witt klęczał. Zaczęto podejrzewać, że to nie samob
 
 10 września 1906 roku gimnazjaliści z Debrzna znowu przyszli do wsi. Tym razem oglądali z nauczycielami manewry wojska. Lekcje przed południem odwołano. [46](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
 
+### Dwór za 800 000 marek
+
+W maju 1909 roku gazeta napisała, że Hilgendorff sprzedał majątek. Kupił go Kraynik z miejscowości Wossarken. Zapłacił 800 000 marek. Dostał 3540 mórg i jeszcze 500 mórg lasu, razem ponad tysiąc hektarów. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/THPC7VXUTI4TYOSPZ4WC3CJ2UHERWZPQ?issuepage=10)
+
+### Zamiast kandydata żandarm
+
+Pod koniec 1911 roku zbliżały się wybory do parlamentu Niemiec. W Myśligoszczy miał przemawiać kandydat Harte. Ludzie przyszli, ale jego nie było. Podobno wezwał go do domu telegram. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OUN7AADWM7ABMSQTMPIMT2JYQKK5YWRJ?issuepage=5)
+
+Wtedy głos zabrał wachmistrz żandarmerii Brandt z [Debrzna](https://adamzorib.github.io/debrzno/). Mówił, że socjaldemokraci kłamią, drwią z religii i psują ludzi. Na koniec był okrzyk na cześć cesarza. Mowę wydrukował dziennik z Człuchowa, a za nim gazeta socjaldemokratów. Żandarm nie wypada w niej dobrze. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OUN7AADWM7ABMSQTMPIMT2JYQKK5YWRJ?issuepage=5)
+
 ### Nafta na weselu
 
 W lipcu 1912 roku gazeta opisała wesele w majątku Düsterbruch. Wszystkie trunki były już wypite, a jednemu robotnikowi dalej chciało się pić. Napił się więc nafty. Czy przez pomyłkę, czy umyślnie, gazeta nie rozstrzygała. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5)
@@ -276,6 +300,12 @@ W 1927 roku do szkoły chodziło 59 dzieci, a uczyło ich dwóch nauczycieli.
 
 Marienfelde w spisie szkół, wiersz 255. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
+### Budowa na wiosnę
+
+Zimą 1930 roku rolnicy z Westfalii oglądali majątki do podziału. Byli w [Barkowie](https://adamzorib.github.io/barkowo/#wycieczka1930), a po południu w Myśligoszczy. Domów jeszcze nie było, ale cegły albo kamienie na budowę leżały już wszędzie. Ziemię nazwali wyjątkowo dobrą. Podobał im się też bardzo stary drewniany kościół. Wieś była ewangelicka, więc autor relacji polecał ją ewangelikom. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5)
+
+W lipcu przyjechali trzej goście, którzy doradzali osadnikom. Jeden kierował ewangelickim biurem osadniczym. Zobaczyli nowe budynki. Na początek wystarczały, ale zdaniem gości trzeba je było lepiej wyposażyć. Za 60 mórg, czyli 15 hektarów, płaciło się w tych stronach od razu 5000–6000 marek. Potem co roku 14–20 marek od morgi. Osadników ewangelików brakowało. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XYP3MHENARLK4Y6WY3Y7ENAMZTDESQPS?issuepage=9) Ilu przyjechało do Myśligoszczy, nie wiemy. W 1925 roku wieś miała 441 mieszkańców, [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html) a w 1933 roku 509. [86](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
 ### Zbieg i motocykle
 
 Na początku listopada 1931 roku niemieckie pismo „Ostland” napisało o zbiegu z polskiego wojska. Miał 26 lat. Zatrzymano go w Debrznie. Pismo zarzuciło mu dwa włamania w Düsterbruchu i dwa w [Mosinach](https://adamzorib.github.io/mosiny/). W Człuchowie miał ukraść trzy rowery i dwa motocykle. Dwa następne motocykle miał sobie przywłaszczyć. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.45.9041402/page/n10)
@@ -293,6 +323,10 @@ Na mapie z 1938 roku wąwóz na zachód od wsi nazywa się „Die Hölle”, c
 ![Piekło za wsią](assets/mapa1938.webp)
 
 Wąwóz „Die Hölle” na zachód od wsi, szaniec na południe. Mapa 1∶25 000. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+
+### Niedźwiedź w Piekle
+
+We wtorek, 11 kwietnia 1933 roku, zatrzymali się tu dwaj wędrowni niedźwiednicy. Zaprowadzili swoje dwa niedźwiedzie do „Hölle”, czyli do Piekła, żeby je nakarmić. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOOVY7T6HHDOPDLYMUV2UCADU6VJT6YB?issuepage=1) To najpewniej wąwóz na zachód od wsi. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Nagle starszy niedźwiedź rzucił się na opiekuna. Walczyli kwadrans, zanim człowiek się wyrwał. Miał ciężkie rany głowy, rąk i nóg. Trafił do szpitala w Człuchowie. Niedźwiedź biegał luzem, więc wójt od razu go zastrzelił. Imion niedźwiedników gazeta nie podała. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOOVY7T6HHDOPDLYMUV2UCADU6VJT6YB?issuepage=1)
 
 ### Luty 1945
 
@@ -402,6 +436,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 II 1858** — List gończy za Moritzem Mappesem. [31](https://www.digitale-sammlungen.de/de/view/bsb10000669?page=722)
 
+**VIII 1862** — Dziedzic Schuckmann prosi z sąsiadami o kolej przez Chojnice. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HR6WZ5BS62KIFY5GM6U6HMQOHGMU57GB?issuepage=6)
+
+**VI 1864** — Gazeta podaje, że majątek kupił generał von Weltzien. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEMCBWIXSZLSFJLOCQG36G7PQGPW5ZCK?issuepage=3)
+
 **1866** — Hornista Zühlke ranny na wojnie z Austrią. [32](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=155)
 
 **1870** — Ewangelicy ze Słupi i Mosin należą odtąd do kościoła w Marienfelde. [34](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
@@ -430,6 +468,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 IX 1906** — Gimnazjaliści oglądają manewry. [46](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
 
+**V 1909** — Majątek sprzedany za 800 000 marek. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/THPC7VXUTI4TYOSPZ4WC3CJ2UHERWZPQ?issuepage=10)
+
+**XII 1911** — Gazeta: na zebraniu wyborczym zamiast kandydata przemówił żandarm. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OUN7AADWM7ABMSQTMPIMT2JYQKK5YWRJ?issuepage=5)
+
 **VII 1912** — Gazeta opisuje wesele, na którym robotnik napił się nafty. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5)
 
 **I 1915** — List gończy za inspektorem majątku. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_014_168886/page/n5)
@@ -440,9 +482,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1927** — W szkole 59 dzieci. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
+**II 1930** — Gazety drukują relację rolnika, który oglądał tu ziemię. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5)
+
 **XI 1931** — Pismo „Ostland” zarzuca zbiegowi z wojska dwa włamania w Düsterbruchu. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.45.9041402/page/n10)
 
 **1932** — Zdjęcie kościoła w kalendarzu powiatowym. [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/112/)
+
+**11 IV 1933** — Niedźwiedź rani swojego opiekuna w miejscu zwanym Piekło. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOOVY7T6HHDOPDLYMUV2UCADU6VJT6YB?issuepage=1)
 
 **15 II 1935** — Jahnz szuka małżeństwa do majątku w Polsce. [57](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71079756/page/n7/mode/1up)
 
@@ -1000,6 +1046,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 110. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 55: Marienfelde, wyznanie ewangelickie, dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+111. [„Berlinische Nachrichten”, 19 VIII 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HR6WZ5BS62KIFY5GM6U6HMQOHGMU57GB?issuepage=6) · DE  
+   S. 6: prośba trzech właścicieli ziemi w sprawie kolei — Odczyt ze skanu · XII 2026
+
+112. [„Berlinische Nachrichten”, 28 VI 1864](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEMCBWIXSZLSFJLOCQG36G7PQGPW5ZCK?issuepage=3) · DE  
+   S. 3: sprzedaż majątku Marienfelde generałowi von Weltzien — Odczyt ze skanu · XII 2026
+
+113. [„Deutsche Tageszeitung”, 28 V 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/THPC7VXUTI4TYOSPZ4WC3CJ2UHERWZPQ?issuepage=10) · DE  
+   S. 10: sprzedaż majątku Marienfelde — Odczyt ze skanu · XII 2026
+
+114. [„Volksblatt”, Halle, 20 XII 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OUN7AADWM7ABMSQTMPIMT2JYQKK5YWRJ?issuepage=5) · DE  
+   S. 5: „Der Gendarm als Wahlredner”. Gazeta socjaldemokratów — Odczyt tekstu maszynowego · XII 2026
+
+115. [„Wittener Tageblatt”, 18 II 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5) · DE  
+   S. 5: relacja uczestnika wyjazdu, „Ostsiedlerfahrt durch die Ostmark”. Ten sam tekst: „Hörder Volksblatt”, 17 II, i „Oldenburgische Volkszeitung”, 18 II 1930 — Odczyt ze skanu · XII 2026
+
+116. [„Harburger Tageblatt”, 11 X 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XYP3MHENARLK4Y6WY3Y7ENAMZTDESQPS?issuepage=9) · DE  
+   S. 9: objazd nowych osiedli w lipcu 1930, relacja ewangelickiej organizacji osadniczej — Odczyt ze skanu · XII 2026
+
+117. [„Der Abend”, 12 IV 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOOVY7T6HHDOPDLYMUV2UCADU6VJT6YB?issuepage=1) · DE  
+   S. 1: wypadek z niedźwiedziem w Marienfelde. Podobnie „Die Glocke”, 13 IV 1933 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
