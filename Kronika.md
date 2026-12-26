@@ -166,7 +166,7 @@ Cztery lata wcześniej szukano też dziewiętnastoletniego parobka stąd, Friedr
 
 W 1866 roku na wojnie z Austrią był hornista Moritz Zühlke z Marienfelde. Kula otarła mu kark. Został przy swojej kompanii. [32](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=155)
 
-W 1870 roku do kościoła w Marienfelde przyłączono na stałe ewangelików ze [Słupi](https://adamzorib.github.io/slupia/) i [Mosin](https://adamzorib.github.io/mosiny/). [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html) [34](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
+W 1870 roku do kościoła w Marienfelde przyłączono na stałe ewangelików ze [Słupi](https://adamzorib.github.io/slupia/) i Mosin. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html) [34](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
 ## 1871–1918 · Do sądu, do dworu i na wojnę
 
@@ -240,7 +240,7 @@ Reinhold Stöß trafił na listy cztery razy. W lipcu 1915 roku: ranny. W lis
 
 ### Wieś i dwór
 
-W 1927 roku do szkoły chodziło 59 dzieci, a uczyło ich dwóch nauczycieli. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Dwór i wieś liczono jeszcze osobno. Kilka lat później stały się jedną gminą. Miała 441 mieszkańców, a wójtem był Stolp. [49](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/164/) [50](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/168/)
+W 1927 roku do szkoły chodziło 59 dzieci, a uczyło ich dwóch nauczycieli. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Nauczyciel Domke z Myśligoszcza kierował w 1925 roku kołem pszczelarzy w sąsiednich [Mosinach](https://adamzorib.github.io/mosiny/). [99](https://archive.org/details/mab-15/page/n72) Dwór i wieś liczono jeszcze osobno. Kilka lat później stały się jedną gminą. Miała 441 mieszkańców, a wójtem był Stolp. [49](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/164/) [50](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/168/)
 
 ![Pięćdziesięcioro dziewięcioro dzieci](assets/szkola1927.webp)
 
@@ -914,6 +914,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Thorner Zeitung nr 206, 2 IX 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1) · DE  
    Wiadomość z Debrzna o dekarzu znalezionym w lesie koło Myśligoszczy. — Odczyt ze skanu · XII 2026
+
+99. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
+   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Domke z Myśligoszcza — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
