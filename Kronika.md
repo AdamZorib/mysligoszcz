@@ -398,6 +398,14 @@ Nowa władza obiecała ludziom ziemię: siedem, dziesięć albo piętnaście hek
 
 Spółdzielnia miała stajnię, obory, chlewy, spichlerz i kuźnię po Niemcach. Zbudowała jeszcze wielką stodołę. Codziennie były zebrania. Kończyły się zwykle „kłótniami o wszystko i o nic”. W 1956 roku spółdzielnię rozwiązano, a gospodarze wrócili na swoją ziemię. Mieszkało tu osiemnaście rodzin, około 96 osób. Z czasem prawie wszyscy odeszli. Według artykułu z tych rodzin został jeden gospodarz, a pałac niszczeje. [133](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
+### Pionierka z Krakowa
+
+Boboszewo do końca 1968 roku [należało do miasta Debrzna](https://adamzorib.github.io/debrzno/#mniejsze1969), a w 2002 roku jeszcze do sołectwa Myśligoszcz. W latach pięćdziesiątych grupa przyjezdnych budowała w Boboszewie państwowe gospodarstwo. Była wśród nich kobieta z Krakowa. „Z tej grupy sama zostałam”, powiedziała gazecie w 2003 roku. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74586)
+
+Jej mąż też tam pracował. Przyjechał z Kieleckiego. Jak opowiadała, uciekł, bo zapomniał dać koniowi jeść i bał się ojca. Do rodziny odezwał się dopiero wtedy, gdy brał ślub. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74586)
+
+W 2003 roku po gospodarstwie zostały ruiny. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74586) Co się z nim stało, opowiada [kronika Debrzna](https://adamzorib.github.io/debrzno/#bieda2003).
+
 ### Pierwsi w powiecie
 
 W 1966 roku gazeta pisała o remontach we wsiach koło Człuchowa. Od Myśligoszczy się zaczęło, „teraz ruch obejmuje cały powiat”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) 3 listopada 1970 roku przyszła wichura i zwaliła we wsi stodołę i oborę. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70678) W latach osiemdziesiątych młodzież ze Związku Socjalistycznej Młodzieży Polskiej budowała kluby i boiska, także w Myśligoszczy. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Wieś zgłosiła też budowę świetlicy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3401)
@@ -597,6 +605,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 2001** — Gazeta pisze o sołtysce, Halinie Bełcik. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67623)
 
 **II 2002** — Firma rezygnuje z pakowania śmieci. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
+
+**X 2003** — Gazeta opisuje ruiny gospodarstwa państwowego w Boboszewie. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74586)
 
 **III 2005** — Kurator nie pozwala zamknąć szkoły. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774)
 
