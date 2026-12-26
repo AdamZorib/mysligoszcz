@@ -164,7 +164,7 @@ Cztery lata wcześniej szukano też dziewiętnastoletniego parobka stąd, Friedr
 
 ### Kolej, byle nie przez piaski
 
-W sierpniu 1862 roku berlińska gazeta wydrukowała prośbę do pruskiej izby panów. Podpisali ją trzej właściciele ziemi: von Schuckmann z Myśligoszczy, Witte z [Mosin](https://adamzorib.github.io/mosiny/) i Maertins z [Głędowa](https://adamzorib.github.io/gledowo/). Chcieli, żeby kolej z Tczewa do Berlina szła przez Chojnice. Wtedy opłaciłoby się wozić zboże do Berlina. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HR6WZ5BS62KIFY5GM6U6HMQOHGMU57GB?issuepage=6)
+W sierpniu 1862 roku berlińska gazeta wydrukowała prośbę do pruskiej izby panów. Podpisali ją trzej właściciele ziemi: von Schuckmann z Myśligoszczy, Witte z [Mosin](https://adamzorib.github.io/mosiny/) i Maertins z [Ględowa](https://adamzorib.github.io/gledowo/). Chcieli, żeby kolej z Tczewa do Berlina szła przez Chojnice. Wtedy opłaciłoby się wozić zboże do Berlina. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HR6WZ5BS62KIFY5GM6U6HMQOHGMU57GB?issuepage=6)
 
 Poseł Hummel wolał inną trasę. O niej napisali ostro. Przez co najmniej piętnaście mil miała iść prawie samym piaskiem, za to tuż koło majątku posła. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HR6WZ5BS62KIFY5GM6U6HMQOHGMU57GB?issuepage=6)
 
