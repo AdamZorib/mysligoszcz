@@ -46,7 +46,7 @@ Pod koniec XIX wieku rybacy narzekali, że ludzie łowią w niej podbierakami i
 
 ### Msza co rano
 
-W 1387 roku pleban z Marienfelde ufundował razem z miastem Debrznem mszę. Miała być odprawiana w tamtejszym kościele codziennie rano. Imienia plebana nie zapisano. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124)
+Pleban Heynrich z Marienfelde ufundował razem z mieszczanami [Debrzna](https://adamzorib.github.io/debrzno/#msza1375) poranną mszę w tamtejszym kościele. On dał pięćdziesiąt grzywien i oni pięćdziesiąt. Dokument ma datę 30 grudnia 1375 roku. [122](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) „Słownik geograficzny” z 1885 roku podaje rok 1387 i pisze, że imienia plebana nie ma. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) To najpewniej pomyłka.
 
 Kościół we wsi był wtedy drewniany. Według niemieckich autorów spalili go Polacy w czasie wojny z zakonem w 1414 roku. [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/112/) [12](https://www.digitale-sammlungen.de/de/view/bsb00066870?page=168) Dawnego zapisu, na którym się oparli, jeszcze nie widzieliśmy.
 
@@ -268,6 +268,20 @@ W lipcu 1912 roku gazeta opisała wesele w majątku Düsterbruch. Wszystkie t
 
 Robotnik zachorował i trzeba było sprowadzić lekarza. Nie wierzono, że przeżyje. Wyzdrowiał. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5) Nazwiska gazeta nie podała.
 
+### Skąd nazwa Alyshof
+
+Na wschód od wsi leżał folwark. Mapa z 1874 roku nie podaje jego nazwy. [35](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) W spisie z 1871 roku przy dworze w Marienfelde jest folwark Schwassdorf: dwa domy i 25 osób. [83](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Słownik z 1885 roku pisze „Schnassdorf”, ale to najpewniej błąd druku. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) Gazety też podawały „Schwaßdorf”. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MACKUJGLBXTRRQ2GNJ6YIF25SIOVKC7?issuepage=16)
+
+W sierpniu 1913 roku gazeta podała, że A. Waschau sprzedał folwark bankowi o nazwie Landbank. Dostał 520 000 marek. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/66U3RQM26JCCOI4VBMOQZK4F6JPP5VXZ?issuepage=23) Takie samo nazwisko nosili późniejsi właściciele dworu. Na początku sierpnia 1914 roku gazeta podała, że bank sprzedał folwark rolnikowi Aly z Wielkiej Kloni koło Tucholi. Ziemi było ponad 1000 mórg, czyli ponad 250 hektarów. Cena wyniosła 530 000 marek. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X6QYBGDSMKOEI2UQAKBA7FARH7FMRGJ7?issuepage=4) Już pod koniec lipca Aly szukał inspektora, czyli zarządcy. Uprzedzał, że gleba jest ciężka. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MACKUJGLBXTRRQ2GNJ6YIF25SIOVKC7?issuepage=16) W czerwcu 1915 roku szukał znowu. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYAH5USAUW4O67IURWNB3FWI36NXK7FI?issuepage=4)
+
+Strona gminy Debrzno podaje, że w 1921 roku folwark dostał nazwę od właściciela: Alyshof, czyli dwór pana Aly. [123](https://turystyka.debrzno.pl/palac-sluzewo/) Gazety pasują do tej daty. W lutym 1919 roku Aly podawał jeszcze adres „Schwaßdorf”. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZF5TJDJYAHUBFZC7OGPMEZXJV3GPXJ7?issuepage=4) W lutym 1926 roku w gazecie był już Alyshof. Paul Aly miał wtedy kłopoty z pieniędzmi i sam poprosił sąd o nadzór, żeby uniknąć bankructwa. Pilnował go sąsiad, Arthur Zander z majątku [Babusch](https://adamzorib.github.io/debrzno/#babusch1864), dziś Boboszewo. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74P4LF7DODLRZDJAKFZ6KXOPV6V7OOZ5?issuepage=4) [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK26FDXEM3GO3FP3W23NLE5ENCT6VOZG?issuepage=8) W sierpniu nadzór zniesiono, też na prośbę Aly. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OPABL3WDQVYFT5BNBJKWJF3A3DYCVVUH?issuepage=20)
+
+![Nadzór na własną prośbę](assets/u_alynadzor1926.webp)
+
+Sąd wyznacza nadzór nad majątkiem Paula Aly z Alyshofu. Pilnuje go Arthur Zander z Babuscha. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74P4LF7DODLRZDJAKFZ6KXOPV6V7OOZ5?issuepage=4)
+
+Mapa z 1938 roku pokazuje „Gut Alyshof” tam, gdzie w 1874 roku stał folwark bez nazwy. [35](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Dziś to miejsce nazywa się Służewo. Strona gminy opisuje tam pałac, zbudowany prawdopodobnie na przełomie XIX i XX wieku. [123](https://turystyka.debrzno.pl/palac-sluzewo/)
+
 ### List gończy za inspektorem
 
 W styczniu 1915 roku gazeta napisała o Ottonie Behrendzie. Był inspektorem, czyli zarządcą, w majątku w Myśligoszczy. Według gazety przywłaszczył sobie kilkaset marek i uciekł. Szukano go listem gończym. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_014_168886/page/n5) Czy go znaleziono i czy zarzut był prawdziwy, nie wiemy.
@@ -420,7 +434,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 VI 1362** — Przywilej dla sołtysa Jana Kalowa. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1387** — Pleban z Marienfelde funduje poranną mszę w Debrznie. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124)
+**30 XII 1375** — Pleban Heynrich z Marienfelde i mieszczanie Debrzna fundują poranną mszę. [122](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1410** — Dziekan z Chojnic każe plebanowi zebrać dziesięcinę dla arcybiskupa. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124)
 
@@ -492,11 +506,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1912** — Gazeta opisuje wesele, na którym robotnik napił się nafty. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5)
 
+**VIII 1914** — Gazeta podaje, że Aly kupił folwark Schwaßdorf za 530 000 marek. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X6QYBGDSMKOEI2UQAKBA7FARH7FMRGJ7?issuepage=4)
+
 **I 1915** — List gończy za inspektorem majątku. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_014_168886/page/n5)
 
 **4 XII 1915** — Dwór szuka pokojówki. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.284.19995894/page/n7/mode/1up)
 
 **28 XI 1918** — Reinhold Stöß po raz czwarty na liście strat. [54](https://doi.org/10.5281/zenodo.18330751)
+
+**9 II 1926** — Sąd wyznacza nadzór nad majątkiem Paula Aly z Alyshofu. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74P4LF7DODLRZDJAKFZ6KXOPV6V7OOZ5?issuepage=4) [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK26FDXEM3GO3FP3W23NLE5ENCT6VOZG?issuepage=8)
 
 **1927** — W szkole 59 dzieci. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -619,6 +637,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Waschau** — właściciele dworu w 1915 roku
 
+**Paul Aly** — właściciel folwarku, który nazwano Alyshof
+
 **Reinhold Stöß** — żołnierz, cztery razy na liście strat
 
 **Stolp** — wójt
@@ -669,15 +689,15 @@ Centrala telefoniczna. W 1914 roku łączyła rozmowy dworu. [55](https://arch
 
 Tu mieszkał pastor. Tu Katarzyna poddała się próbie wody. [17](https://www.digitale-sammlungen.de/de/view/bsb11883248?page=1)
 
-### Alyshof (Alyshof)
+### Służewo (Alyshof)
 
-Folwark na wschód od wsi. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Folwark na wschód od wsi. Do 1921 roku Schwaßdorf, potem Alyshof. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) [123](https://turystyka.debrzno.pl/palac-sluzewo/)
 
 ### Boboszewo (Babusch)
 
 Od stycznia 2003 roku osobne sołectwo. Wcześniej należało do sołectwa Myśligoszcz. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74586)
 
-### Düsterbruch (Düsterbruch)
+### Bolesławowo (Düsterbruch)
 
 Folwark. Dawniej w tych samych rękach co Marienfelde. [18](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=56)
 
@@ -1103,6 +1123,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
    S. 6: szkoła w Myśligoszczy w akcji „Szkoła z prawami dziecka”: happening „Balony do nieba”. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921, nr 112](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 126–127 (obrazy 148–149): fundacja porannej mszy w Debrznie, 30 XII 1375; „her Heynrich unsir pfarrer von Mergenfelde” dołożył 50 grzywien. — Odczyt ze skanu · XII 2026
+
+123. [Pałac Służewo, strona turystyczna gminy Debrzno, 2021](https://turystyka.debrzno.pl/palac-sluzewo/) · PL  
+   Folwark Schwassdorf, od 1921 roku Alyshof, nazwany od Paula Aly. Dziś Służewo. — Opracowanie wtórne · XII 2026
+
+124. [Berliner Tageblatt, 26 VIII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/66U3RQM26JCCOI4VBMOQZK4F6JPP5VXZ?issuepage=23) · DE  
+   S. 23: A. Waschau sprzedał Schwassdorf, około 900 mórg, bankowi Landbank za 520 000 marek. — Odczyt ze skanu · XII 2026
+
+125. [Deutsche Tageszeitung, 24 II 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TZF5TJDJYAHUBFZC7OGPMEZXJV3GPXJ7?issuepage=4) · DE  
+   S. 4: ogłoszenie pana Aly z adresem „Schwaßdorf bei Buchholz”. — Odczyt ze skanu · XII 2026
+
+126. [Deutsche Tageszeitung, 8 VIII 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X6QYBGDSMKOEI2UQAKBA7FARH7FMRGJ7?issuepage=4) · DE  
+   S. 4: Landbank sprzedaje rolnikowi Aly majątek Schwaßdorf w powiecie człuchowskim. — Odczyt ze skanu · XII 2026
+
+127. [Deutsche Tageszeitung, 25 VII 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MACKUJGLBXTRRQ2GNJ6YIF25SIOVKC7?issuepage=16) · DE  
+   S. 16: P. Aly ze Schwaßdorfu koło Debrzna szuka inspektora. — Odczyt ze skanu · XII 2026
+
+128. [Deutsche Tageszeitung, 5 VI 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYAH5USAUW4O67IURWNB3FWI36NXK7FI?issuepage=4) · DE  
+   S. 4: Aly znowu szuka inspektora. Majątek ma 1000 mórg. — Odczyt ze skanu · XII 2026
+
+129. [Berliner Börsen-Zeitung, 12 II 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74P4LF7DODLRZDJAKFZ6KXOPV6V7OOZ5?issuepage=4) · DE  
+   S. 4: nadzór nad majątkiem Paula Aly z Alyshofu. — Odczyt ze skanu · XII 2026
+
+130. [Berliner Börsen-Zeitung, 16 II 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK26FDXEM3GO3FP3W23NLE5ENCT6VOZG?issuepage=8) · DE  
+   S. 8: lista nadzorów, data 9 lutego. Nazwisko nadzorcy z błędem: „Kander”. — Odczyt ze skanu · XII 2026
+
+131. [Deutscher Reichsanzeiger, 20 VIII 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OPABL3WDQVYFT5BNBJKWJF3A3DYCVVUH?issuepage=20) · DE  
+   S. 20: sąd w Debrznie znosi nadzór na wniosek Paula Aly. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
