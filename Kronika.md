@@ -64,7 +64,7 @@ Marienfeldt w spisie podatkowym, wydanie z 1911 roku. [13](https://archive.or
 
 6 grudnia 1577 roku w Słupsku wyświęcono na pastora Daniela Kniphofa ze Sławna. Miał objąć kościół „w Marienfelde koło Frydlądu”. [14](https://archive.org/details/archiv-fur-reformationsgeschichte-10) Frydląd to dzisiejsze Debrzno. To najstarszy znany ślad ewangelików we wsi. [14](https://archive.org/details/archiv-fur-reformationsgeschichte-10)
 
-W 1653 roku katolicki urzędnik kościelny doniósł, że zbór działa tu „bezprawnie”. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) Zbór przetrwał. Pastor mieszkał jednak w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/) i od 1722 roku miał pod opieką trzy kościoły. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html)
+W 1653 roku katolicki urzędnik kościelny doniósł, że zbór działa tu „bezprawnie”. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) Zbór przetrwał. Pastor mieszkał jednak w Starym Gronowie i od 1722 roku miał pod opieką trzy kościoły. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html)
 
 Przed 1721 rokiem wieś należała do rodziny von der Goltz. W 1721 roku przejęli ją Jan Rafał Gruszczyński i jego żona Dorota, z domu właśnie Goltz. [15](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=257) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html)
 
@@ -242,6 +242,10 @@ Na początku grudnia 1893 roku gazeta napisała o owczarzu Hoffmannie i jego 
 
 We wrześniu 1897 roku gazeta z Grudziądza zbierała pieniądze dla powodzian. Drukowała, kto ile dał. Szkoła w Myśligoszczy przysłała 8 marek i 72 fenigi. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_206_264720/page/n2)
 
+### Order na jubileuszu
+
+Dziedzic Hilgendorff był patronem, czyli opiekunem kościoła w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/#jubileusz1902). We wrześniu 1902 roku, na stulecie tego kościoła, dostał Order Orła Czerwonego czwartej klasy. [133](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_230_164171/page/n1)
+
 ### Człowiek w lesie
 
 Pod koniec sierpnia 1905 roku dekarz Julius Witt z Debrzna wyszedł z domu. Podobno szedł do pracy poza miastem. W poniedziałek rano rozeszła się wiadomość, że w lesie koło Myśligoszczy ktoś wisi na drzewie. To był on. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1)
@@ -365,6 +369,16 @@ W 1946 roku przyjechała do Myśligoszczy rodzina z Kielecczyzny. Dostała po
 Rolnicy przychodzili „od rana do wieczora”. Ojciec i syn kuli konie, okuwali drewniane koła wozów i klepali lemiesze, siekiery i kosy. Na zimę konie dostawały podkowy z wkręcanymi kolcami, żeby nie ślizgały się na lodzie. Potem przyszły ciągniki. Kowale przerabiali lemiesze od konnych pługów tak, żeby pasowały do pługów ciągnikowych. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053)
 
 W maju 2007 roku gazeta napisała, że ostatniego konia podkuto tu siedem lat wcześniej. Kuźnia nadal stała: murowana, pod dachówką, z podcieniem i dwuskrzydłowymi wrotami. Czasem jeszcze w niej pracowano. Kowal miał osiemdziesiąt lat i opowiadał o swojej pracy dzieciom, które przychodziły na lekcje. Pracownicy skansenu „spod Poznania” chcieli kuźnię rozebrać i zabrać do siebie. Rodzina się nie zgodziła. „Stara jest i pewnie przeprowadzki by nie przeżyła”, tłumaczył syn kowala. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053)
+
+### „Czwórka”
+
+Służewo, dawny Alyshof, nazywa się też „Czwórką”. Jego powojenną historię znamy tylko z jednego artykułu z 2023 roku. Autorzy korzystali między innymi z kroniki Myśligoszczy. Dokumentów nie cytują. [132](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+
+Po wojnie do majątku przyjechała duża grupa osadników. Zajęli pałac i czworaki, czyli domy, w których wcześniej mieszkali robotnicy. Najpierw przyjechali sami mężczyźni. Nocowali na dworze i tępili gryzonie, których było mnóstwo. Potem sprowadzili kobiety, a niektórzy także dzieci. W pałacu żyło się znośnie. Rodzinom w czworakach było bardzo ciężko. [132](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+
+Nowa władza obiecała ludziom ziemię: siedem, dziesięć albo piętnaście hektarów. W 1954 roku w „Czwórce” powstała jednak spółdzielnia produkcyjna, czyli wspólne gospodarstwo. Autorzy piszą, że mieszkańców „w zasadzie zmuszono”. Straszono ich obowiązkowymi dostawami dla państwa. Były groźby, a nawet aresztowania. Każdemu zostawiono jeden hektar. Reszta, po około dziewięć hektarów, była wspólna. [132](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+
+Spółdzielnia miała stajnię, obory, chlewy, spichlerz i kuźnię po Niemcach. Zbudowała jeszcze wielką stodołę. Codziennie były zebrania. Kończyły się zwykle „kłótniami o wszystko i o nic”. W 1956 roku spółdzielnię rozwiązano, a gospodarze wrócili na swoją ziemię. Mieszkało tu osiemnaście rodzin, około 96 osób. Z czasem prawie wszyscy odeszli. Według artykułu z tych rodzin został jeden gospodarz, a pałac niszczeje. [132](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 ### Pierwsi w powiecie
 
@@ -496,6 +510,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1901** — Gazeta podaje, że Büttner sprzedał Düsterbruch. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520425/page/n1)
 
+**IX 1902** — Hilgendorff dostaje order. [133](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_230_164171/page/n1)
+
 **VIII 1905** — W lesie znaleziono ciało dekarza Witta. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1)
 
 **10 IX 1906** — Gimnazjaliści oglądają manewry. [46](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
@@ -533,6 +549,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1946** — Rodzina kowali z Kielecczyzny dostaje kuźnię. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053)
 
 **27 V 1947** — Ogłoszono nazwę Myśligoszcz. [59](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f)
+
+**1954** — W Służewie, czyli „Czwórce”, powstaje spółdzielnia produkcyjna. [132](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+
+**1956** — Spółdzielnia w Służewie zostaje rozwiązana. [132](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 **11 III 1966** — Grodzisko trafia do rejestru zabytków. [61](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
@@ -1153,6 +1173,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Deutscher Reichsanzeiger, 20 VIII 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OPABL3WDQVYFT5BNBJKWJF3A3DYCVVUH?issuepage=20) · DE  
    S. 20: sąd w Debrznie znosi nadzór na wniosek Paula Aly. — Odczyt ze skanu · XII 2026
+
+132. [Adam Satro, Dariusz Stanecki, „Niknące perełki. Pałac Alyshof w Służewie”, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
+   S. 21–23: osadnicy po wojnie, spółdzielnia z lat 1954–1956, ilu ludzi zostało. — Opracowanie wtórne · odczyt XII 2026
+
+133. [„Die Presse”, Toruń, nr 230, 1 X 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_230_164171/page/n1) · DE  
+   Wiadomość ze Złotowa z 28 września: order dla Hilgendorffa z Marienfelde — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
