@@ -206,7 +206,7 @@ W powiatach toruńskim i chełmińskim było w tym czasie po jednym chorym. [
 
 W 1887 roku Robert Wiese miał 24 lata i 106 uczniów. Uczył ich sam, wszystkich w jednej klasie. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
-Posada w Myśligoszczy bywała wolna. Od października 1866 roku szkoła nie miała nauczyciela. Chętni mieli wysłać świadectwa do dworu. [92](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=360) W 1895 roku na własną prośbę odszedł nauczyciel Steltner. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_050_257280/page/n5) Rok później szukano następnego, a od stycznia 1900 roku znowu. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337894/page/n2) [95](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=301) Pisało się już nie do dworu, tylko do inspektora szkolnego, w 1896 roku w Człuchowie, a trzy lata później w Debrznie. Ogłoszenia mówiły teraz o „pierwszej” posadzie, więc nauczycieli było pewnie już dwóch. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337894/page/n2) [95](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=301)
+Posada w Myśligoszczy bywała wolna. Od października 1866 roku szkoła nie miała nauczyciela. Chętni mieli wysłać świadectwa do dworu. [92](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=360) W 1895 roku na własną prośbę odszedł nauczyciel Steltner. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_050_257280/page/n5) Rok później szukano następnego, a od stycznia 1900 roku znowu. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337894/page/n2) [95](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=301) Pisało się już nie do dworu, tylko do inspektora szkolnego, w 1896 roku w Człuchowie, a trzy lata później w Debrznie. Ogłoszenia mówiły teraz o „pierwszej” posadzie, więc nauczycieli było pewnie już dwóch. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77337894/page/n2) [95](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=301) Wykaz szkół z listopada 1900 roku to potwierdza: wieś ma w nim dwie posady. [110](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ![Wolna posada](assets/szkola1866.webp)
 
@@ -997,6 +997,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [R. Jehke, Territoriale Veränderungen: Stadt Preußisch Friedland](https://www.territorial.de/pommern/schlocha/prfriedl.htm) · DE  
    17 X 1928: obszar dworski Düsterbruch włączony do miasta — Strona internetowa · XII 2026
+
+110. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 55: Marienfelde, wyznanie ewangelickie, dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
