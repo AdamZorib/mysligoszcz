@@ -432,11 +432,13 @@ Tego samego lata, w 2005 roku, wieś urządziła dożynki. Rzucano drewnianą 
 
 ### Pierożki z jabłkami
 
-Szkolny klub 4-H działał od 2000 roku. Za pierwszy projekt dostał w Warszawie główną nagrodę i puchar ministra. Potem dzieci urządzały wyspę, włączały ją do szlaku rowerowego i badały, jak się piecze chleb. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
+Szkolny klub 4-H działał od 2000 roku. Za pierwszy projekt dostał w Warszawie główną nagrodę i puchar ministra. Potem dzieci urządzały wyspę, włączały ją do szlaku rowerowego i badały, jak się piecze chleb. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609) Chodziły do gospodarstw, w których chleb piekło się jeszcze w domu, i poznawały pracę piekarni. Do swojej pracy dołączyły album w kształcie chleba. We wrześniu 2005 roku gazeta napisała, że dostały za to drugie miejsce w konkursie ogólnopolskim. Po nagrodę pojechały na zlot do Końskowoli, gdzie było ponad tysiąc dzieci i młodzieży. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
 
 W 2006 roku wymyśliły ciasto z tego, co akurat dojrzewa. Pierożki z jabłkami dały im pierwsze miejsce, puchar marszałka i pięć dni w hotelu w Sopocie. Do tego namiot, lodówkę na wyjazdy i rower do ćwiczeń. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627)
 
 Rok wcześniej we wsi rozegrano pierwszy turniej tenisa stołowego. W finale studentka „rozłożyła sołtysa na łopatki”. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775)
+
+W 2008 roku klub przygotował strój mleczarki i piosenkę na melodię „Hej, sokoły”. Na targach rolniczych w Lubaniu dostał za nie pierwsze miejsce w konkursie na najciekawszy strój do pracy w rolnictwie. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
 
 ### Pytają tylko o piec
 
@@ -600,6 +602,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 2005** — Dożynki z dzidą i cepem. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81955)
 
+**IX 2005** — Gazeta pisze o drugim miejscu w kraju za pracę o pieczeniu chleba. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
+
 **VIII 2006** — Pierożki z jabłkami wygrywają konkurs. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627)
 
 **XII 2006** — Mieszkańcy grożą zablokowaniem szosy. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645)
@@ -607,6 +611,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 2007** — Gazeta opisuje domowy chleb i stary piec. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
 
 **2007** — Tour de Pologne omija wieś. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266)
+
+**VI 2008** — Gazeta pisze o nagrodzie za strój mleczarki. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
 
 **XI 2009** — Uczniowie wypuszczają balony z prawami dziecka. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
@@ -1220,6 +1226,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [Hamburger Tageblatt, gazeta partii nazistowskiej, 28 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) · DE  
    S. 6: rektor uniwersytetu w Hamburgu u studentów na polach, między innymi w Marienfelde. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) · PL  
+   S. 6: „Nagrodzeni za chleb”, klub 4-H z Myśligoszczy na zlocie w Końskowoli. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515) · PL  
+   S. 15: „Mała mleczarka zachwyciła jury”, konkurs na strój do pracy w rolnictwie, targi w Lubaniu. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
