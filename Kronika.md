@@ -344,9 +344,23 @@ Kościół ucierpiał w walkach w 1945 roku. [2](https://poewangelicku.pl/prz
 
 Dziś we wsi jest kaplica Matki Boskiej Częstochowskiej. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
+### Kuźnia
+
+W 1946 roku przyjechała do Myśligoszczy rodzina z Kielecczyzny. Dostała ponad dziewięć hektarów ziemi, a razem z gospodarstwem poniemiecką kuźnię. W tej rodzinie zawód kowala przechodził z ojca na syna. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053)
+
+Rolnicy przychodzili „od rana do wieczora”. Ojciec i syn kuli konie, okuwali drewniane koła wozów i klepali lemiesze, siekiery i kosy. Na zimę konie dostawały podkowy z wkręcanymi kolcami, żeby nie ślizgały się na lodzie. Potem przyszły ciągniki. Kowale przerabiali lemiesze od konnych pługów tak, żeby pasowały do pługów ciągnikowych. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053)
+
+W maju 2007 roku gazeta napisała, że ostatniego konia podkuto tu siedem lat wcześniej. Kuźnia nadal stała: murowana, pod dachówką, z podcieniem i dwuskrzydłowymi wrotami. Czasem jeszcze w niej pracowano. Kowal miał osiemdziesiąt lat i opowiadał o swojej pracy dzieciom, które przychodziły na lekcje. Pracownicy skansenu „spod Poznania” chcieli kuźnię rozebrać i zabrać do siebie. Rodzina się nie zgodziła. „Stara jest i pewnie przeprowadzki by nie przeżyła”, tłumaczył syn kowala. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053)
+
 ### Pierwsi w powiecie
 
 W 1966 roku gazeta pisała o remontach we wsiach koło Człuchowa. Od Myśligoszczy się zaczęło, „teraz ruch obejmuje cały powiat”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) 3 listopada 1970 roku przyszła wichura i zwaliła we wsi stodołę i oborę. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70678) W latach osiemdziesiątych młodzież ze Związku Socjalistycznej Młodzieży Polskiej budowała kluby i boiska, także w Myśligoszczy. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Wieś zgłosiła też budowę świetlicy. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3401)
+
+### Angielski w wakacje
+
+Latem 2000 roku ponad dwadzieścioro dzieci uczyło się w szkole w Myśligoszczy angielskiego. Lekcje prowadziła wolontariuszka z Amerykańskiego Korpusu Pokoju. Letni obóz urządziła Fundacja Edukacyjna 4-H. Pomogła między innymi rada sołecka. Bez ludzi stąd „obozu by nie było”, mówiła miejscowa nauczycielka. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59873)
+
+W lipcu tego samego roku gazeta napisała też o prezencie. Szkoła dostała od telekomunikacji trzy komputery. Wcześniej miała jeden. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59870)
 
 ### Granatowym maluchem
 
@@ -383,6 +397,10 @@ Rok wcześniej we wsi rozegrano pierwszy turniej tenisa stołowego. W finale st
 W 2007 roku kilka rodzin piekło jeszcze własny chleb. W jednym z domów piec miał około stu lat. Kiedy rodzina wprowadziła się tu po wojnie, już był stary. Ciasto rosło dziesięć godzin. Potem trzeba je było ugniatać co najmniej godzinę. Naraz wchodziło szesnaście dużych bochenków. „Jak się źle wyrobi, domownicy wyczują”, mówiła gospodyni. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056) Jej matka piekła jeszcze na liściu kapusty. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
 
 Przed wojną mieszkali w tym domu szewc i krawiec. Czasem przyjeżdżają potomkowie dawnych mieszkańców. „Pytają jedynie o piec”. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
+
+### Balony do nieba
+
+W listopadzie 2009 roku minęło dwadzieścia lat od uchwalenia Konwencji o prawach dziecka. Szkoła w Myśligoszczy przyłączyła się do akcji UNICEF. Od początku miesiąca rozmawiano na lekcjach o prawach dzieci. Potem każdy uczeń napisał na balonie prawo, które uważał za najważniejsze, i balony poleciały „do nieba”. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) Jakie prawa wybrały dzieci, gazeta nie podaje.
 
 ### Dziury i motocyklista
 
@@ -494,6 +512,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 II 1945** — Wieś zajmują wojska radzieckie. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
+**1946** — Rodzina kowali z Kielecczyzny dostaje kuźnię. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053)
+
 **27 V 1947** — Ogłoszono nazwę Myśligoszcz. [59](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f)
 
 **11 III 1966** — Grodzisko trafia do rejestru zabytków. [61](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
@@ -501,6 +521,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1966** — Gazeta: odbudowa wsi zaczęła się w Myśligoszczy. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245)
 
 **3 XI 1970** — Wichura zwala stodołę i oborę. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70678)
+
+**lato 2000** — Obóz z angielskim w szkole. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59873)
 
 **IX 2001** — Szkolny klub 4-H najlepszy w Polsce. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
 
@@ -521,6 +543,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 2007** — Gazeta opisuje domowy chleb i stary piec. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
 
 **2007** — Tour de Pologne omija wieś. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266)
+
+**XI 2009** — Uczniowie wypuszczają balony z prawami dziecka. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
 **2010** — Myśligoszcz wygrywa jeden z turniejów sołectw. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651)
 
@@ -1067,6 +1091,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [„Der Abend”, 12 IV 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOOVY7T6HHDOPDLYMUV2UCADU6VJT6YB?issuepage=1) · DE  
    S. 1: wypadek z niedźwiedziem w Marienfelde. Podobnie „Die Glocke”, 13 IV 1933 — Odczyt ze skanu · XII 2026
+
+118. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053) · PL  
+   S. 12: reportaż z poniemieckiej kuźni w Myśligoszczy i rozmowa z osiemdziesięcioletnim kowalem i jego synem. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 VII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59873) · PL  
+   S. 7: obozy językowe Fundacji Edukacyjnej 4-H w Czarnem, Rychnowach i Myśligoszczy. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 VII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59870) · PL  
+   S. 2, „Nieoczekiwany prezent”: trzy komputery od telekomunikacji dla szkoły w Myśligoszczy. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
+   S. 6: szkoła w Myśligoszczy w akcji „Szkoła z prawami dziecka”: happening „Balony do nieba”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
