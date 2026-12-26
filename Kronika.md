@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Gród, sołtys i rzeczka
 
-Przez Myśligoszcz biegnie szosa z [Człuchowa](https://adamzorib.github.io/czluchow/) do Debrzna. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Do 1945 roku wieś nazywała się Marienfelde, czyli „pole Marii”. Imię Marii wzięła zapewne od patronki kościoła. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W jej historii ciągle ktoś jest w drodze.
+Przez Myśligoszcz biegnie szosa z [Człuchowa](https://adamzorib.github.io/czluchow/) do Debrzna. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Do 1945 roku wieś nazywała się Marienfelde, czyli „pole Marii”. Imię Marii wzięła zapewne od patronki kościoła. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124)
 
 ### Gimnazjaliści i stary grób
 
@@ -66,6 +66,8 @@ Marienfeldt w spisie podatkowym, wydanie z 1911 roku. [13](https://archive.or
 
 W 1653 roku katolicki urzędnik kościelny doniósł, że zbór działa tu „bezprawnie”. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) Zbór przetrwał. Pastor mieszkał jednak w Starym Gronowie i od 1722 roku miał pod opieką trzy kościoły. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html)
 
+### Gruszczyńscy przejmują wieś
+
 Przed 1721 rokiem wieś należała do rodziny von der Goltz. W 1721 roku przejęli ją Jan Rafał Gruszczyński i jego żona Dorota, z domu właśnie Goltz. [15](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=257) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html)
 
 ### Kościół, który znamy ze zdjęcia
@@ -106,7 +108,7 @@ W 1772 roku wieś zajęły Prusy. Hołd nowemu królowi złożył Karl Ernst G
 
 ### Cztery dni w krytym wozie
 
-Lista z 1798 roku pokazuje co innego. Pułkownik był kalwinem. Tak samo jego żona, dwie krewne, rządca Johann Trouchon, służący Homburger i pokojówka Christiania. We wsi był jeszcze rolnik Krüger z rodziną i pasterz Peter Born z córką Katarzyną. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1938-35.22709710/page/n230/mode/1up)
+Według listy z 1798 roku pułkownik Gruszczyński był jednak kalwinem, a nie luteraninem. Tak samo jego żona, dwie krewne, rządca Johann Trouchon, służący Homburger i pokojówka Christiania. We wsi był jeszcze rolnik Krüger z rodziną i pasterz Peter Born z córką Katarzyną. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1938-35.22709710/page/n230/mode/1up)
 
 Pułkownik wyjednał, żeby dwa razy w roku przyjeżdżał do nich kaznodzieja Crüger ze Słupska. To było dwanaście [mil](https://adamzorib.github.io/czarne/slownik.html#mila). Crüger jechał własnym krytym wozem. Każda podróż zajmowała cztery dni i rzadko obywała się bez przygód. Pułkownik latami dokładał do tego 60 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar) z własnej kieszeni. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1938-35.22709710/page/n230/mode/1up)
 
@@ -116,7 +118,7 @@ W 1798 roku pułkownik miał siedemdziesiąt lat. Poprosił króla, żeby pań
 
 ### Następca z Berlina
 
-Po nim przyjeżdżał Friedrich Schleiermacher, znany teolog. Robił to przez dwa lata, zanim został profesorem w Halle. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1938-35.22709710/page/n230/mode/1up) Skarżył się na „fatalne podróżowanie”. [21](https://www.digitale-sammlungen.de/de/view/bsb00045779?page=138)
+Po Crügerze przyjeżdżał Friedrich Schleiermacher, znany teolog. Robił to przez dwa lata, zanim został profesorem w Halle. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1938-35.22709710/page/n230/mode/1up) Skarżył się na „fatalne podróżowanie”. [21](https://www.digitale-sammlungen.de/de/view/bsb00045779?page=138)
 
 ### Chłopiec z dworu
 
@@ -150,17 +152,21 @@ Znaleziono go martwego na drodze między Nieżychowicami a Chojnicami, obok wó
 
 Wiadomość o śmierci wyrobnika Liebherza. [27](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=214)
 
-### Niebieski szal
+### Para w gorzelni
 
 W 1841 roku nowy dziedzic von Schuckmann ogłosił, że do gorzelni wstawi urządzenie parowe. Kto był przeciw, miał cztery tygodnie na sprzeciw. [28](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=717)
+
+### Parobek bez rysopisu
+
+W 1854 roku szukano dziewiętnastoletniego parobka z Myśligoszczy, Friedricha Brocoba. Chodziło o zwykłą kradzież. Urząd nie umiał podać, jak wygląda. Prosił jednak, żeby odstawić go w więzach. [30](https://www.digitale-sammlungen.de/de/view/bsb10795763?page=474)
+
+### Uciekinier w niebieskim szalu
 
 W lutym 1858 roku z więzienia w Sulechowie uciekł Moritz Mappes, 24 lata, „podobno” urodzony w Marienfelde. Podejrzewano go o fałszowanie papierów. List gończy opisał go dokładnie: czarne włosy, wąsy, brązowe spodnie, kalosze i niebieski szal w białe pasy. [31](https://www.digitale-sammlungen.de/de/view/bsb10000669?page=722) Czy go złapano, nie wiemy.
 
 ![Kalosze i niebieski szal](assets/ucieczka1858.webp)
 
 List gończy za Moritzem Mappesem. [31](https://www.digitale-sammlungen.de/de/view/bsb10000669?page=722)
-
-Cztery lata wcześniej szukano też dziewiętnastoletniego parobka stąd, Friedricha Brocoba. Chodziło o zwykłą kradzież. Urząd nie umiał podać, jak wygląda. Prosił jednak, żeby odstawić go w więzach. [30](https://www.digitale-sammlungen.de/de/view/bsb10795763?page=474)
 
 ### Kolej, byle nie przez piaski
 
@@ -180,6 +186,8 @@ Koniec wiadomości o sprzedaży majątków. Marienfelde to Myśligoszcz. 28 cze
 
 W 1866 roku na wojnie z Austrią był hornista Moritz Zühlke z Marienfelde. Kula otarła mu kark. Został przy swojej kompanii. [32](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=155)
 
+### Ewangelicy ze Słupi i Mosin
+
 W 1870 roku do kościoła w Marienfelde przyłączono na stałe ewangelików ze Słupi i Mosin. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html) [34](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
 ## 1871–1918 · Do sądu, do dworu i na wojnę
@@ -196,31 +204,33 @@ Folwark Düsterbruch leży między Myśligoszczą a Debrznem. [54](http://maps.
 
 Ogłoszenie urzędu z 22 listopada 1878 roku. Folwark ma być osobnym obszarem dworskim. [102](https://archive.org/details/pbc.gda.pl.Nr_49_74397/page/n3)
 
-W sierpniu 1888 roku gazeta podała, że majątek Schröderrichtera sprzedano na przymusowej licytacji. Miał 812 mórg, czyli około 200 hektarów. Za 135 000 marek kupił go Büttner, syn właściciela młyna Bruchmühle, najpewniej tego koło [Wierzchowa](https://adamzorib.github.io/wierzchowo/#bruchmuhle1913). [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814/page/n1) W marcu 1901 roku gazeta podała, że Büttner sprzedał folwark Bauerowi z Poznania. Cena wyniosła 150 000 marek. [106](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520425/page/n1) W październiku 1928 roku folwark włączono do miasta Debrzna. [110](https://www.territorial.de/pommern/schlocha/prfriedl.htm)
+W sierpniu 1888 roku gazeta podała, że majątek Schröderrichtera sprzedano na przymusowej licytacji. Miał 812 mórg, czyli około 200 hektarów. Za 135 000 marek kupił go Büttner, syn właściciela młyna Bruchmühle, najpewniej tego koło [Wierzchowa](https://adamzorib.github.io/wierzchowo/#bruchmuhle1913). [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814/page/n1)
 
 W październiku 1898 roku gazeta pisała o planie małej kolei przez Düsterbruch. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Więcej o tym planie jest w [kronice Uniechowa](https://adamzorib.github.io/uniechow/#wezel1898).
 
-### Drugi generał
+W marcu 1901 roku gazeta podała, że Büttner sprzedał folwark Bauerowi z Poznania. Cena wyniosła 150 000 marek. [106](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520425/page/n1) W październiku 1928 roku folwark włączono do miasta Debrzna. [110](https://www.territorial.de/pommern/schlocha/prfriedl.htm)
 
-Jeden generał się tu urodził, drugi tu umarł. Helmuth von Weltzien pochodził z Meklemburgii. W 1818 roku był grenadierem i miał około dziewiętnastu lat. Już w styczniu następnego roku był podchorążym. Czterdzieści lat po wstąpieniu do wojska został generałem. Wcześniej był komendantem twierdzy w Głogowie. W 1863 roku odszedł na emeryturę. [92](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287)
+### Śmierć generała Weltziena
+
+Helmuth von Weltzien pochodził z Meklemburgii. W 1818 roku był grenadierem i miał około dziewiętnastu lat. Już w styczniu następnego roku był podchorążym. Czterdzieści lat po wstąpieniu do wojska został generałem. Wcześniej był komendantem twierdzy w Głogowie. W 1863 roku odszedł na emeryturę. [92](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287)
 
 ![Przebieg służby](assets/weltzien1879.webp)
 
 Wpis o generale w druku z 1895 roku. W ostatnim wierszu: zmarł „zu Marienfelde, Kr. Schlochau”, czyli w Myśligoszczy. [92](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287)
 
-Zmarł 22 lipca 1879 roku w Myśligoszczy. [92](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287) Tego samego dnia lipca, 71 lat wcześniej, urodził się tu Adolf von Rosenberg-Gruszczynski. [24](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=381) Weltzien najpewniej kupił tutejszy majątek w 1864 roku. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEMCBWIXSZLSFJLOCQG36G7PQGPW5ZCK?issuepage=3)
+Zmarł 22 lipca 1879 roku w Myśligoszczy. [92](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287) Tego samego dnia lipca, 71 lat wcześniej, urodził się tu inny generał, Adolf von Rosenberg-Gruszczynski. [24](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=381) Weltzien najpewniej kupił tutejszy majątek w 1864 roku. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEMCBWIXSZLSFJLOCQG36G7PQGPW5ZCK?issuepage=3)
 
 ### Trzy godziny burzy
 
 17 lipca 1886 roku o trzeciej po południu z zachodu nadeszła burza. Trwała prawie do szóstej, z ulewą i gradem. Pioruny trafiły w pojedyncze domy w Myśligoszczy, [Barkowie](https://adamzorib.github.io/barkowo/) i Jaromierzu. Część z nich spłonęła. W sąsiedniej [Słupi](https://adamzorib.github.io/slupia/) piorun uderzył w wieżę kościoła, ale jej nie zapalił. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6DN2QFGE77ZW5INHOFJ6NPX6L556PT6?issuepage=5) Czyje domy się spaliły, gazeta nie napisała.
 
-### Dwa sąsiednie domy
+### Tyfus w folwarku
 
 Latem 1886 roku urząd liczył chorych na tyfus plamisty w całej rejencji kwidzyńskiej, od Torunia po Człuchów. Wymienił tylko jedno ognisko choroby: folwark Düsterbruch koło Marienfelde. Zachorowało tam sześć osób z dwóch sąsiednich domów. Pod koniec września troje było już zdrowych, a troje jeszcze się leczyło. [91](https://www.digitale-sammlungen.de/de/view/bsb11465136?page=318) Czy wyzdrowieli, nie wiemy.
 
 W powiatach toruńskim i chełmińskim było w tym czasie po jednym chorym. [91](https://www.digitale-sammlungen.de/de/view/bsb11465136?page=318)
 
-### Jeden nauczyciel
+### Szkoła i jej nauczyciele
 
 W 1887 roku Robert Wiese miał 24 lata i 106 uczniów. Uczył ich sam, wszystkich w jednej klasie. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
@@ -262,7 +272,7 @@ Pod koniec sierpnia 1905 roku dekarz Julius Witt z Debrzna wyszedł z domu. P
 
 Drzewko było słabe, a Witt klęczał. Zaczęto podejrzewać, że to nie samobójstwo, tylko morderstwo. Z Chojnic przyjechał prokurator, a z [Białego Boru](https://adamzorib.github.io/bialy-bor/) lekarz. Dwie osoby z rodziny aresztowano. [99](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1) Czym skończyła się ta sprawa, nie wiemy.
 
-### Bez lekcji
+### Manewry wojska
 
 10 września 1906 roku gimnazjaliści z Debrzna znowu przyszli do wsi. Tym razem oglądali z nauczycielami manewry wojska. Lekcje przed południem odwołano. [47](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
 
@@ -312,7 +322,7 @@ W grudniu 1915 roku trwała wojna. We dworze mieszkali już państwo Waschau. 
 
 Ogłoszenie dworu w gazecie „Der Gesellige”. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.284.19995894/page/n7/mode/1up)
 
-### Cztery razy na liście
+### Cztery razy na liście strat
 
 Nazwiska rannych i zabitych drukowano na listach strat. Ich dzisiejszy indeks ma 106 wpisów z Marienfelde i sąsiedniego folwarku Düsterbruch. Dwadzieścia razy stoi przy nich, że żołnierz zginął albo zmarł. [55](https://doi.org/10.5281/zenodo.18330751)
 
@@ -320,15 +330,15 @@ Reinhold Stöß trafił na listy cztery razy. W lipcu 1915 roku: ranny. W lis
 
 ## 1918–1945 · Piekło za wsią i ziemia za granicą
 
-### Wieś i dwór
+### Szkoła, wieś i dwór
 
-W 1927 roku do szkoły chodziło 59 dzieci, a uczyło ich dwóch nauczycieli. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Nauczyciel Domke z Myśligoszczy kierował w 1925 roku kołem pszczelarzy w sąsiednich [Mosinach](https://adamzorib.github.io/mosiny/). [100](https://archive.org/details/mab-15/page/n72) Dwór i wieś liczono jeszcze osobno. Kilka lat później stały się jedną gminą. Miała 441 mieszkańców, a wójtem był Stolp. [50](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/164/) [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/168/)
+W 1927 roku do szkoły chodziło 59 dzieci, a uczyło ich dwóch nauczycieli. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Nauczyciel Domke z Myśligoszczy kierował w 1925 roku kołem pszczelarzy w sąsiednich [Mosinach](https://adamzorib.github.io/mosiny/). [100](https://archive.org/details/mab-15/page/n72) Dwór i wieś liczono jeszcze osobno. Kilka lat później stały się jedną gminą. Wójtem był Stolp. [50](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/164/) [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/168/)
 
 ![Pięćdziesięcioro dziewięcioro dzieci](assets/szkola1927.webp)
 
 Marienfelde w spisie szkół, wiersz 255. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
-### Budowa na wiosnę
+### Majątek do podziału
 
 Zimą 1930 roku rolnicy z Westfalii oglądali majątki do podziału. Byli w [Barkowie](https://adamzorib.github.io/barkowo/#wycieczka1930), a po południu w Myśligoszczy. Domów jeszcze nie było, ale cegły albo kamienie na budowę leżały już wszędzie. Ziemię nazwali wyjątkowo dobrą. Podobał im się też bardzo stary drewniany kościół. Wieś była ewangelicka, więc autor relacji polecał ją ewangelikom. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5)
 
@@ -364,7 +374,7 @@ W lutym 1935 roku M. Jahnz z Marienfelde ogłosił w niemieckiej gazecie w 
 
 Latem 1939 roku u gospodarzy w okolicy pracowali studenci z Hamburga. Pod koniec lipca odwiedził ich na polach rektor tamtejszego uniwersytetu, profesor Gundert. Był w [Dębnicy](https://adamzorib.github.io/debnica/#studenci1939), Mosinach, Słupi i Myśligoszczy. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) Pisała o tym gazeta partii nazistowskiej. Twierdziła, że gospodarze bardzo się cieszyli z tej pomocy. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) Takie gazety miały chwalić władzę, więc nie wiemy, co ludzie naprawdę myśleli.
 
-### Luty 1945
+### Wojska radzieckie we wsi
 
 Kalendarz walk z gazety podaje, że wojska radzieckie zajęły wieś 24 lutego 1945 roku, tego samego dnia co Debrzno, Słupię i Mosiny. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) W Debrznie [data nie jest jednak całkiem pewna](https://adamzorib.github.io/debrzno/#luty1945). Co przeżyli mieszkańcy, nie wiemy. Nie znaleźliśmy żadnego świadka, który by to opisał.
 
@@ -406,7 +416,7 @@ Jej mąż też tam pracował. Przyjechał z Kieleckiego. Jak opowiadała, uciek
 
 W 2003 roku po gospodarstwie zostały ruiny. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74586) Co się z nim stało, opowiada [kronika Debrzna](https://adamzorib.github.io/debrzno/#bieda2003).
 
-### Pierwsi w powiecie
+### Remonty, wichura i boiska
 
 W 1966 roku gazeta pisała o remontach we wsiach koło Człuchowa. Od Myśligoszczy się zaczęło, „teraz ruch obejmuje cały powiat”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) 3 listopada 1970 roku przyszła wichura i zwaliła we wsi stodołę i oborę. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70678) W latach osiemdziesiątych młodzież ze Związku Socjalistycznej Młodzieży Polskiej budowała kluby i boiska, także w Myśligoszczy. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Wieś zgłosiła też budowę świetlicy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3401)
 
@@ -426,31 +436,35 @@ W latach siedemdziesiątych stało tu jeszcze dużo grobowców. „Później by
 
 „Sołtys Myśligoszczy chodzi w spódnicy”, napisała gazeta w grudniu 2001 roku. Halina Bełcik była wdową. Sama prowadziła gospodarstwo: trzynaście i pół hektara, dwa ciągniki, chlewnia. Na sołtysa wybrały ją dwie trzecie głosujących. „Najgorsza jest dla mnie jesienna orka”, przyznała. „Już samo ustawienie pługa jest trudne”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67623)
 
-W tamtych latach dzieci ze szkolnego klubu 4-H, w którym robiły własne projekty, urządziły ze szkołą wyspę do odpoczynku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) Stanął na niej wigwam. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67623) W 2002 roku pewna firma chciała pakować śmieci w dawnej jednostce wojskowej. Mieszkańcy zaprotestowali i firma zrezygnowała. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
+### Protest w sprawie śmieci
+
+W 2002 roku pewna firma chciała pakować śmieci w dawnej jednostce wojskowej. Mieszkańcy zaprotestowali i firma zrezygnowała. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
 
 ### Szkoła zostaje
 
-Szkoła w Myśligoszczy była najmniejszą wiejską szkołą w gminie. W 2003 roku chodziło do niej 84 dzieci. Osiem na dziesięć dojeżdżało. Miała podjazdy i uczyła też dzieci z niepełnosprawnościami. W jej znaku jedno dziecko podawało rękę drugiemu, na wózku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) Szkoła wydawała gazetkę „Prymusik” i dawała wszystkim drugie śniadanie. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542)
+Szkoła w Myśligoszczy była najmniejszą wiejską szkołą w gminie. W 2003 roku chodziło do niej 84 dzieci. Osiem na dziesięć dojeżdżało. Miała podjazdy i uczyła też dzieci z niepełnosprawnościami. W jej znaku jedno dziecko podawało rękę drugiemu, na wózku. Szkoła wydawała gazetkę „Prymusik” i dawała wszystkim drugie śniadanie. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542)
 
 Na początku marca 2005 roku gazeta podała, że radni chcą ją zlikwidować, „mimo zdecydowanego sprzeciwu mieszkańców”. Miała zostać tylko filia dla najmłodszych klas. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81772) Dwa tygodnie później gazeta doniosła, że kurator się nie zgodził. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774) W 2010 roku szkoła działała dalej, już po remoncie. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651)
 
-### Snopek i sutanna
+### Turniej tenisa stołowego
 
-Tego samego lata, w 2005 roku, wieś urządziła dożynki. Rzucano drewnianą dzidą do dzika. Dzieci rozdzielały owies, pszenicę i żyto. Ksiądz miał rozerwać snopek, ale przeszkadzała mu sutanna. Burmistrz zremisował w młóceniu cepem. „Trenowałem, gdy byłem jeszcze dzieckiem”, wyjaśnił. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81955)
+W marcu 2005 roku gazeta opisała pierwszy turniej tenisa stołowego we wsi. W finale studentka „rozłożyła sołtysa na łopatki”. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775)
 
-### Pierożki z jabłkami
+### Dożynki
 
-Szkolny klub 4-H działał od 2000 roku. Za pierwszy projekt dostał w Warszawie główną nagrodę i puchar ministra. Potem dzieci urządzały wyspę, włączały ją do szlaku rowerowego i badały, jak się piecze chleb. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609) Chodziły do gospodarstw, w których chleb piekło się jeszcze w domu, i poznawały pracę piekarni. Do swojej pracy dołączyły album w kształcie chleba. We wrześniu 2005 roku gazeta napisała, że dostały za to drugie miejsce w konkursie ogólnopolskim. Po nagrodę pojechały na zlot do Końskowoli, gdzie było ponad tysiąc dzieci i młodzieży. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
+Latem 2005 roku wieś urządziła dożynki. Rzucano drewnianą dzidą do dzika. Dzieci rozdzielały owies, pszenicę i żyto. Ksiądz miał rozerwać snopek, ale przeszkadzała mu sutanna. Burmistrz zremisował w młóceniu cepem. „Trenowałem, gdy byłem jeszcze dzieckiem”, wyjaśnił. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81955)
+
+### Klub 4-H i pierożki z jabłkami
+
+Szkolny klub 4-H, w którym dzieci robiły własne projekty, działał od 2000 roku. Za pierwszy projekt dostał w Warszawie główną nagrodę i puchar ministra. Potem dzieci urządziły ze szkołą wyspę do odpoczynku, na której stanął wigwam. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542) [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67623) Włączały ją do szlaku rowerowego i badały, jak się piecze chleb. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609) Chodziły do gospodarstw, w których chleb piekło się jeszcze w domu, i poznawały pracę piekarni. Do swojej pracy dołączyły album w kształcie chleba. We wrześniu 2005 roku gazeta napisała, że dostały za to drugie miejsce w konkursie ogólnopolskim. Po nagrodę pojechały na zlot do Końskowoli, gdzie było ponad tysiąc dzieci i młodzieży. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
 
 W 2006 roku wymyśliły ciasto z tego, co akurat dojrzewa. Pierożki z jabłkami dały im pierwsze miejsce, puchar marszałka i pięć dni w hotelu w Sopocie. Do tego namiot, lodówkę na wyjazdy i rower do ćwiczeń. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627)
-
-Rok wcześniej we wsi rozegrano pierwszy turniej tenisa stołowego. W finale studentka „rozłożyła sołtysa na łopatki”. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775)
 
 W 2008 roku klub przygotował strój mleczarki i piosenkę na melodię „Hej, sokoły”. Na targach rolniczych w Lubaniu dostał za nie pierwsze miejsce w konkursie na najciekawszy strój do pracy w rolnictwie. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
 
 ### Pytają tylko o piec
 
-W 2007 roku kilka rodzin piekło jeszcze własny chleb. W jednym z domów piec miał około stu lat. Kiedy rodzina wprowadziła się tu po wojnie, już był stary. Ciasto rosło dziesięć godzin. Potem trzeba je było ugniatać co najmniej godzinę. Naraz wchodziło szesnaście dużych bochenków. „Jak się źle wyrobi, domownicy wyczują”, mówiła gospodyni. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056) Jej matka piekła jeszcze na liściu kapusty. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
+W 2007 roku kilka rodzin piekło jeszcze własny chleb. W jednym z domów piec miał około stu lat. Kiedy rodzina wprowadziła się tu po wojnie, już był stary. Ciasto rosło dziesięć godzin. Potem trzeba je było ugniatać co najmniej godzinę. Naraz wchodziło szesnaście dużych bochenków. „Jak się źle wyrobi, domownicy wyczują”, mówiła gospodyni. Jej matka piekła jeszcze na liściu kapusty. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
 
 Przed wojną mieszkali w tym domu szewc i krawiec. Czasem przyjeżdżają potomkowie dawnych mieszkańców. „Pytają jedynie o piec”. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
 
@@ -467,6 +481,8 @@ W 2009 roku ktoś sfotografował przy szosie motocyklistę zbitego z drewnian
 ![Motocyklista](assets/motocyklista2009.webp)
 
 Stoi przy płocie, obok szosy. Zdjęcie: geo573, CC BY 3.0, Wikimedia Commons, kadr przycięty i pomniejszony. [7](https://commons.wikimedia.org/wiki/File:Motocyklista_-_panoramio.jpg)
+
+### Wygrany turniej i wieś dzisiaj
 
 W 2010 roku wieś wygrała jeden z turniejów sołectw i miała najpiękniejszy wieniec na dożynkach gminy. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651) [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) W 2021 roku Myśligoszcz miała 210 mieszkańców. [1](https://pl.wikipedia.org/wiki/My%C5%9Bligoszcz)
 
@@ -534,37 +550,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1892** — Do sądu jest już tylko sześć kilometrów. [44](https://www.digitale-sammlungen.de/de/view/bsb11501509?page=114)
 
-**XII 1893** — Trzydzieści marek od cesarza na złote gody Hoffmannów. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_287_246376/page/n4)
-
-**IX 1897** — Szkoła daje pieniądze dla powodzian. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_206_264720/page/n2)
-
 **III 1901** — Gazeta podaje, że Büttner sprzedał Düsterbruch. [106](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520425/page/n1)
-
-**IX 1902** — Hilgendorff dostaje order. [134](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_230_164171/page/n1)
 
 **17 V 1903** — Żandarm przyjeżdża po zgodę na zebranie. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2)
 
 **VIII 1905** — W lesie znaleziono ciało dekarza Witta. [99](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1)
 
-**10 IX 1906** — Gimnazjaliści oglądają manewry. [47](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
-
 **V 1909** — Majątek sprzedany za 800 000 marek. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/THPC7VXUTI4TYOSPZ4WC3CJ2UHERWZPQ?issuepage=10)
 
 **XII 1911** — Gazeta: na zebraniu wyborczym zamiast kandydata przemówił żandarm. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OUN7AADWM7ABMSQTMPIMT2JYQKK5YWRJ?issuepage=5)
-
-**VII 1912** — Gazeta opisuje wesele, na którym robotnik napił się nafty. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5)
 
 **VIII 1914** — Gazeta podaje, że Aly kupił folwark Schwaßdorf za 530 000 marek. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X6QYBGDSMKOEI2UQAKBA7FARH7FMRGJ7?issuepage=4)
 
 **I 1915** — List gończy za inspektorem majątku. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_014_168886/page/n5)
 
-**4 XII 1915** — Dwór szuka pokojówki. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.284.19995894/page/n7/mode/1up)
-
 **28 XI 1918** — Reinhold Stöß po raz czwarty na liście strat. [55](https://doi.org/10.5281/zenodo.18330751)
+
+**1921** — Folwark Schwaßdorf dostaje nazwę Alyshof. [124](https://turystyka.debrzno.pl/palac-sluzewo/)
 
 **9 II 1926** — Sąd wyznacza nadzór nad majątkiem Paula Aly z Alyshofu. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74P4LF7DODLRZDJAKFZ6KXOPV6V7OOZ5?issuepage=4) [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK26FDXEM3GO3FP3W23NLE5ENCT6VOZG?issuepage=8)
 
 **1927** — W szkole 59 dzieci. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**X 1928** — Düsterbruch włączono do miasta Debrzna. [110](https://www.territorial.de/pommern/schlocha/prfriedl.htm)
 
 **II 1930** — Gazety drukują relację rolnika, który oglądał tu ziemię. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5)
 
@@ -583,6 +591,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **24 II 1945** — Wieś zajmują wojska radzieckie. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **1946** — Rodzina kowali z Kielecczyzny dostaje kuźnię. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053)
+
+**1946 albo 1970** — Rozbiórka kościoła. Źródła podają różne lata. [5](https://turystyka.debrzno.pl/kosciol-w-mysligoszczy/) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html)
 
 **27 V 1947** — Ogłoszono nazwę Myśligoszcz. [60](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f)
 
@@ -610,8 +620,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 2005** — Kurator nie pozwala zamknąć szkoły. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774)
 
-**VIII 2005** — Dożynki z dzidą i cepem. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81955)
-
 **IX 2005** — Gazeta pisze o drugim miejscu w kraju za pracę o pieczeniu chleba. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
 
 **VIII 2006** — Pierożki z jabłkami wygrywają konkurs. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81627)
@@ -621,10 +629,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 2007** — Gazeta opisuje domowy chleb i stary piec. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82056)
 
 **2007** — Tour de Pologne omija wieś. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266)
-
-**VI 2008** — Gazeta pisze o nagrodzie za strój mleczarki. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82515)
-
-**XI 2009** — Uczniowie wypuszczają balony z prawami dziecka. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
 **2010** — Myśligoszcz wygrywa jeden z turniejów sołectw. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651)
 
