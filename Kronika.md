@@ -623,7 +623,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1789 | 30 dymów | Domy z kominem. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html) |
 | 1818 | 217 | 29 domów. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/mysligoszcz.html) |
 | po 1840 | 400 | 35 domów. Dane z połowy lat czterdziestych. [29](https://www.digitale-sammlungen.de/de/view/bsb10016144?page=318) |
-| przed 1867 | 425 | Druk z 1868 roku. 41 domów. [33](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) |
+| 1864 | 425 | Druk z 1868 roku. 41 domów. [33](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) |
 | 1867 | 490 | We wsi 223, na dworze 267. [84](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 442 | We wsi 236, na dworze 206. 396 ewangelików, 46 katolików. [84](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 439 | We wsi 231, na dworze 208. [40](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
