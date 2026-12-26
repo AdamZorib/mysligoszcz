@@ -20,7 +20,7 @@ Szwedzi go nie usypali. Archeolog Władysław Łęga zaliczył to grodzisko do n
 
 ![„Schwedenschanze”](assets/mapa1874.webp)
 
-Szaniec podpisano na południe od wsi. Mapa 1∶100 000 z późniejszymi uzupełnieniami. [35](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+Szaniec podpisano na południe od wsi. Mapa 1∶100 000 z późniejszymi uzupełnieniami. [35](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ![„Grodzisko nizinne w Myśligoszczy”](assets/grodzisko1966.webp)
 
@@ -222,6 +222,14 @@ Drzewko było słabe, a Witt klęczał. Zaczęto podejrzewać, że to nie samob
 
 10 września 1906 roku gimnazjaliści z Debrzna znowu przyszli do wsi. Tym razem oglądali z nauczycielami manewry wojska. Lekcje przed południem odwołano. [46](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
 
+### List gończy za inspektorem
+
+W styczniu 1915 roku gazeta napisała o Ottonie Behrendzie. Był inspektorem, czyli zarządcą, w majątku w Myśligoszczy. Według gazety przywłaszczył sobie kilkaset marek i uciekł. Szukano go listem gończym. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_014_168886/page/n5) Czy go znaleziono i czy zarzut był prawdziwy, nie wiemy.
+
+![Inspektor z Marienfelde](assets/u_inspektor1915.webp)
+
+Wiadomość z Debrzna z 13 stycznia. Marienfelde to Myśligoszcz. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_014_168886/page/n5)
+
 ### Pokojówka do dworu
 
 W grudniu 1915 roku trwała wojna. We dworze mieszkali już państwo Waschau. Pani domu szukała pokojówki. Dziewczyna miała prasować na połysk, podawać do stołu i trochę szyć. „Miła powierzchowność. Dom jest bezdzietny”. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.284.19995894/page/n7/mode/1up)
@@ -256,7 +264,7 @@ Na mapie z 1938 roku wąwóz na zachód od wsi nazywa się „Die Hölle”, c
 
 ![Piekło za wsią](assets/mapa1938.webp)
 
-Wąwóz „Die Hölle” na zachód od wsi, szaniec na południe. Mapa 1∶25 000. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+Wąwóz „Die Hölle” na zachód od wsi, szaniec na południe. Mapa 1∶25 000. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
 
 ### Luty 1945
 
@@ -385,6 +393,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1905** — W lesie znaleziono ciało dekarza Witta. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1)
 
 **10 IX 1906** — Gimnazjaliści oglądają manewry. [46](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
+
+**I 1915** — List gończy za inspektorem majątku. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_014_168886/page/n5)
 
 **4 XII 1915** — Dwór szuka pokojówki. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.284.19995894/page/n7/mode/1up)
 
@@ -685,7 +695,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    „Über das fatale Reisen”: gminy Wilhelminendorf, Coccejendorf, Marienfelde i Tuchel. — Odczyt ze skanu · XII 2026
 
 22. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów 1796–1802: Marienfelde, Düsterbruch, „Adliche Waldung”. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów 1796–1802: Marienfelde, Düsterbruch, „Adliche Waldung”. — Odczyt ze skanu · XII 2026
 
 23. [Berlinische Nachrichten von Staats- und gelehrten Sachen, maj 1816](https://www.digitale-sammlungen.de/de/view/bsb10486250?page=480) · DE  
    Ogłoszenie sprzedaży dóbr Marienfelde, Chojnice, 3 V 1816, radca Lenz. — Odczyt ze skanu · XII 2026
@@ -917,6 +927,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
    S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Domke z Myśligoszcza — Odczyt ze skanu · XII 2026
+
+100. [„Die Presse”, Toruń, nr 14, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_014_168886/page/n5) · DE  
+   Wiadomość z Debrzna z 13 stycznia: ucieczka inspektora z Myśligoszczy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
