@@ -174,6 +174,18 @@ W 1870 roku do kościoła w Marienfelde przyłączono na stałe ewangelików 
 
 Nowym dziedzicem był Karl Hilgendorff. Miał prawie 900 hektarów i cegielnię. [11](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=124) W 1875 roku w jego stajni wybuchła nosacizna, zaraźliwa choroba, od której konie padają. [37](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=75) Ustała w sierpniu 1876 roku. Po dwóch i pół roku wróciła, choć zwierzęta wyglądały zdrowo. Raport weterynarzy podał to jako przykład. [36](https://www.digitale-sammlungen.de/de/view/bsb11385651?page=54)
 
+### Folwark zmienia właścicieli
+
+Folwark Düsterbruch leży między Myśligoszczą a Debrznem. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Dziś to Bolesławowo. [108](https://ehemalige-ostgebiete.de/en/place/20997-dusterbruch) Najpierw należał do obszaru dworskiego Marienfelde. Królewskie rozporządzenie z 28 października 1878 roku zrobiło z niego osobny obszar dworski. [101](https://archive.org/details/pbc.gda.pl.Nr_49_74397/page/n3)
+
+![„Vorwerk Düsterbruch”](assets/u_dbruch1878.webp)
+
+Ogłoszenie urzędu z 22 listopada 1878 roku. Folwark ma być osobnym obszarem dworskim. [101](https://archive.org/details/pbc.gda.pl.Nr_49_74397/page/n3)
+
+W sierpniu 1888 roku gazeta podała, że majątek Schröderrichtera sprzedano na przymusowej licytacji. Miał 812 mórg, czyli około 200 hektarów. Za 135 000 marek kupił go Büttner, syn właściciela młyna Bruchmühle, najpewniej tego koło [Wierzchowa](https://adamzorib.github.io/wierzchowo/#bruchmuhle1913). [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814/page/n1) W marcu 1901 roku gazeta podała, że Büttner sprzedał folwark Bauerowi z Poznania. Cena wyniosła 150 000 marek. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520425/page/n1) W październiku 1928 roku folwark włączono do miasta Debrzna. [109](https://www.territorial.de/pommern/schlocha/prfriedl.htm)
+
+W październiku 1898 roku gazeta pisała o planie małej kolei przez Düsterbruch. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Więcej o tym planie jest w [kronice Uniechowa](https://adamzorib.github.io/uniechow/#wezel1898).
+
 ### Drugi generał
 
 Jeden generał się tu urodził, drugi tu umarł. Helmuth von Weltzien pochodził z Meklemburgii. W 1818 roku był grenadierem i miał około dziewiętnastu lat. Już w styczniu następnego roku był podchorążym. Czterdzieści lat po wstąpieniu do wojska został generałem. Wcześniej był komendantem twierdzy w Głogowie. W 1863 roku odszedł na emeryturę. [91](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287)
@@ -208,6 +220,10 @@ Sąd był w Człuchowie, dwanaście kilometrów od wsi. Do Debrzna, gdzie też 
 
 Uzasadnienie zmiany sądu w druku pruskiej Izby Panów. [42](https://www.digitale-sammlungen.de/de/view/bsb11502327?page=63)
 
+### Trzydzieści marek od cesarza
+
+Na początku grudnia 1893 roku gazeta napisała o owczarzu Hoffmannie i jego żonie z folwarku Düsterbruch. Byli małżeństwem od pięćdziesięciu lat. Z okazji złotych godów cesarz przyznał im 30 marek. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_287_246376/page/n4) Imion gazeta nie podała.
+
 ### Dla powodzian
 
 We wrześniu 1897 roku gazeta z Grudziądza zbierała pieniądze dla powodzian. Drukowała, kto ile dał. Szkoła w Myśligoszczy przysłała 8 marek i 72 fenigi. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_206_264720/page/n2)
@@ -221,6 +237,12 @@ Drzewko było słabe, a Witt klęczał. Zaczęto podejrzewać, że to nie samob
 ### Bez lekcji
 
 10 września 1906 roku gimnazjaliści z Debrzna znowu przyszli do wsi. Tym razem oglądali z nauczycielami manewry wojska. Lekcje przed południem odwołano. [46](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
+
+### Nafta na weselu
+
+W lipcu 1912 roku gazeta opisała wesele w majątku Düsterbruch. Wszystkie trunki były już wypite, a jednemu robotnikowi dalej chciało się pić. Napił się więc nafty. Czy przez pomyłkę, czy umyślnie, gazeta nie rozstrzygała. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5)
+
+Robotnik zachorował i trzeba było sprowadzić lekarza. Nie wierzono, że przeżyje. Wyzdrowiał. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5) Nazwiska gazeta nie podała.
 
 ### List gończy za inspektorem
 
@@ -253,6 +275,12 @@ W 1927 roku do szkoły chodziło 59 dzieci, a uczyło ich dwóch nauczycieli.
 ![Pięćdziesięcioro dziewięcioro dzieci](assets/szkola1927.webp)
 
 Marienfelde w spisie szkół, wiersz 255. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+### Zbieg i motocykle
+
+Na początku listopada 1931 roku niemieckie pismo „Ostland” napisało o zbiegu z polskiego wojska. Miał 26 lat. Zatrzymano go w Debrznie. Pismo zarzuciło mu dwa włamania w Düsterbruchu i dwa w [Mosinach](https://adamzorib.github.io/mosiny/). W Człuchowie miał ukraść trzy rowery i dwa motocykle. Dwa następne motocykle miał sobie przywłaszczyć. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.45.9041402/page/n10)
+
+Część rowerów miał sprzedać, a resztę zepsuć. Trafił do więzienia w Złotowie. „Ostland” był niechętny Polsce. Wiadomości zza granicy drukował pod nagłówkiem „Z zagrabionej nam Marchii Wschodniej”. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.45.9041402/page/n10) Czy zarzuty były prawdziwe i jaki zapadł wyrok, nie wiemy.
 
 ### Ziemia za granicą
 
@@ -378,6 +406,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1870** — Ewangelicy ze Słupi i Mosin należą odtąd do kościoła w Marienfelde. [34](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
+**28 X 1878** — Düsterbruch staje się osobnym obszarem dworskim. [101](https://archive.org/details/pbc.gda.pl.Nr_49_74397/page/n3)
+
 **22 VII 1879** — W Myśligoszczy umiera generał Helmuth von Weltzien. [91](https://www.digitale-sammlungen.de/de/view/bsb11574423?page=287)
 
 **ok. 1882** — Gimnazjaliści pomagają przy wykopaliskach. [8](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324)
@@ -386,13 +416,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — Jeden nauczyciel uczy 106 dzieci. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
+**VIII 1888** — Gazeta pisze o przymusowej licytacji folwarku Düsterbruch. [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814/page/n1)
+
 **1 X 1892** — Do sądu jest już tylko sześć kilometrów. [43](https://www.digitale-sammlungen.de/de/view/bsb11501509?page=114)
 
+**XII 1893** — Trzydzieści marek od cesarza na złote gody Hoffmannów. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_287_246376/page/n4)
+
 **IX 1897** — Szkoła daje pieniądze dla powodzian. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_206_264720/page/n2)
+
+**III 1901** — Gazeta podaje, że Büttner sprzedał Düsterbruch. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520425/page/n1)
 
 **VIII 1905** — W lesie znaleziono ciało dekarza Witta. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549632/page/n1)
 
 **10 IX 1906** — Gimnazjaliści oglądają manewry. [46](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531)
+
+**VII 1912** — Gazeta opisuje wesele, na którym robotnik napił się nafty. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5)
 
 **I 1915** — List gończy za inspektorem majątku. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_014_168886/page/n5)
 
@@ -401,6 +439,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 XI 1918** — Reinhold Stöß po raz czwarty na liście strat. [54](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — W szkole 59 dzieci. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**XI 1931** — Pismo „Ostland” zarzuca zbiegowi z wojska dwa włamania w Düsterbruchu. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.45.9041402/page/n10)
 
 **1932** — Zdjęcie kościoła w kalendarzu powiatowym. [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/112/)
 
@@ -930,6 +970,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [„Die Presse”, Toruń, nr 14, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_014_168886/page/n5) · DE  
    Wiadomość z Debrzna z 13 stycznia: ucieczka inspektora z Myśligoszczy — Odczyt ze skanu · XII 2026
+
+101. [Dziennik Urzędowy rejencji kwidzyńskiej, nr 49, 1878, s. 316](https://archive.org/details/pbc.gda.pl.Nr_49_74397/page/n3) · DE  
+   Ogłoszenie z 22 listopada: Düsterbruch oddzielony od Marienfelde w powiecie człuchowskim — Odczyt ze skanu · XII 2026
+
+102. [„Thorner Presse”, Toruń, nr 202, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814/page/n1) · DE  
+   Wiadomość z Debrzna z 26 sierpnia: przymusowa licytacja majątku Düsterbruch — Odczyt ze skanu · XII 2026
+
+103. [„Der Gesellige”, Grudziądz, nr 287, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_287_246376/page/n4) · DE  
+   Wiadomość z Debrzna z 5 grudnia: złote gody Hoffmannów z Düsterbruchu — Odczyt ze skanu · XII 2026
+
+104. [„Der Gesellige”, Grudziądz, nr 241, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
+   Wiadomość z Lędyczka z 11 października: plan dwóch małych kolei — Odczyt ze skanu · XII 2026
+
+105. [„Thorner Zeitung”, Toruń, nr 64, 1901](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520425/page/n1) · DE  
+   Wiadomość z Debrzna z 14 marca: Büttner sprzedaje Düsterbruch — Odczyt ze skanu · XII 2026
+
+106. [„Die Presse”, Toruń, nr 173, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5) · DE  
+   Wiadomość z Debrzna z 22 lipca: nafta na weselu w Düsterbruchu — Odczyt ze skanu · XII 2026
+
+107. [„Ostland”, nr 45, 6 XI 1931](https://archive.org/details/dlibra.bibliotekaelblaska.pl.45.9041402/page/n10) · DE  
+   Wiadomość z Debrzna: zarzuty wobec zatrzymanego zbiega z polskiego wojska. Niemiecki tygodnik związany z organizacją Deutscher Ostbund, niechętny Polsce — Odczyt ze skanu · XII 2026
+
+108. [Ehemalige Ostgebiete, spis dawnych i dzisiejszych nazw miejscowości](https://ehemalige-ostgebiete.de/en/place/20997-dusterbruch) · DE  
+   Düsterbruch w powiecie Schlochau to dzisiejsze Bolesławowo — Strona internetowa · XII 2026
+
+109. [R. Jehke, Territoriale Veränderungen: Stadt Preußisch Friedland](https://www.territorial.de/pommern/schlocha/prfriedl.htm) · DE  
+   17 X 1928: obszar dworski Düsterbruch włączony do miasta — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
