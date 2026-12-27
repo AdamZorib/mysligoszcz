@@ -30,6 +30,8 @@ Wpis grodziska do rejestru zabytków. [62](https://polona.pl/preview/d8b1be25-ff
 
 17 czerwca 1362 roku, dzień po Bożym Ciele, [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Henryk von Thaba wystawił w Człuchowie dokument. Oddał Janowi Kalowowi 45 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) do zasiedlenia. W dokumencie wieś nazywa się Mergenfeld. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-78)
+
 Pięć łanów było dla sołtysa, bez czynszu. Cztery komtur przeznaczył dla plebana, „abyśmy nie zapomnieli o duszach wszystkich wiernych”. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Aby nie zapomnieć o duszach”](assets/przywilej1362.webp)
@@ -1249,4 +1251,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z 1362 i 1570 roku znamy z wydań drukowanych, nie z oryginałów. Źródła podają różne lata budowy ostatniego kościoła, 1732 i około 1772, oraz różne lata rozbiórki. Listy strat z pierwszej wojny znamy z indeksu, druku nie oglądaliśmy. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z 1362 i 1570 roku znamy z wydań drukowanych, nie z oryginałów. Źródła podają różne lata budowy ostatniego kościoła, 1732 i około 1772, oraz różne lata rozbiórki. Listy strat z pierwszej wojny znamy z indeksu, druku nie oglądaliśmy. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Myśligoszczy, w: Ziemia Czarne, https://adamzorib.github.io/mysligoszcz/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
